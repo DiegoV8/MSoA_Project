@@ -1,4 +1,4 @@
-# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui
+# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -43,16 +43,16 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/libnanogui.a")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/libnanogui.a")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/include/nanogui" FILES_MATCHING REGEX "/[^/]*\\.h$")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/include/nanogui" FILES_MATCHING REGEX "/[^/]*\\.h$")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/cmake_install.cmake")
 
 endif()
 

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<scene>
+	<integrator type="path_mis"/>
+
+	<camera type="perspective">
+		<float name="fov" value="27.7856"/>
+		<transform name="toWorld">
+			<scale value="-1,1,1"/>
+			<lookat target="0, 0.893051, 4.41198" origin="0, 0.919769, 5.41159" up="0, 1, 0"/>
+		</transform>
+
+		<integer name="height" value="600"/>
+		<integer name="width" value="800"/>
+	</camera>
+
+	<sampler type="independent">
+		<integer name="sampleCount" value="512"/>
+	</sampler>
+
+	<!-- 1. White paint: floor, ceiling, back wall -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/walls.obj"/>
+		<bsdf type="measured">
+			<string name="filename" value="../../../MERL_mats/white-paint.binary"/>
+		</bsdf>
+	</mesh>
+
+	<!-- 2. Red specular plastic: left wall -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/leftwall.obj"/>
+		<bsdf type="measured">
+			<string name="filename" value="../../../MERL_mats/red-specular-plastic.binary"/>
+		</bsdf>
+	</mesh>
+
+	<!-- 3. Blue acrylic: right wall -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/rightwall.obj"/>
+		<bsdf type="measured">
+			<string name="filename" value="../../../MERL_mats/blue-acrylic.binary"/>
+		</bsdf>
+	</mesh>
+
+	<!-- 4. Gold paint: back-left sphere -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/sphere_gold.obj"/>
+		<bsdf type="measured">
+			<string name="filename" value="../../../MERL_mats/gold-paint.binary"/>
+		</bsdf>
+	</mesh>
+
+	<!-- 5. Yellow plastic: back-right sphere -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/sphere_yellow.obj"/>
+		<bsdf type="measured">
+			<string name="filename" value="../../../MERL_mats/yellow-plastic.binary"/>
+		</bsdf>
+	</mesh>
+
+	<!-- 6. Beige fabric: front-left block -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/block_fabric.obj"/>
+		<bsdf type="measured">
+			<string name="filename" value="../../../MERL_mats/beige-fabric.binary"/>
+		</bsdf>
+	</mesh>
+
+	<!-- 7. Colonial maple: front-right block -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/block_maple.obj"/>
+		<bsdf type="measured">
+			<string name="filename" value="../../../MERL_mats/colonial-maple-223.binary"/>
+		</bsdf>
+	</mesh>
+
+	<!-- Ceiling area light -->
+	<mesh type="obj">
+		<string name="filename" value="meshes/light.obj"/>
+		<emitter type="area">
+			<color name="radiance" value="40 40 40"/>
+		</emitter>
+	</mesh>
+</scene>

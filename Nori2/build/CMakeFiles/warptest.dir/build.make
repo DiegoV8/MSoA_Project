@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/warptest.dir/depend.make
@@ -70,102 +70,102 @@ include CMakeFiles/warptest.dir/progress.make
 include CMakeFiles/warptest.dir/flags.make
 
 CMakeFiles/warptest.dir/src/warp.cpp.o: CMakeFiles/warptest.dir/flags.make
-CMakeFiles/warptest.dir/src/warp.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp
+CMakeFiles/warptest.dir/src/warp.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp
 CMakeFiles/warptest.dir/src/warp.cpp.o: CMakeFiles/warptest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/warptest.dir/src/warp.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/warp.cpp.o -MF CMakeFiles/warptest.dir/src/warp.cpp.o.d -o CMakeFiles/warptest.dir/src/warp.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/warptest.dir/src/warp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/warp.cpp.o -MF CMakeFiles/warptest.dir/src/warp.cpp.o.d -o CMakeFiles/warptest.dir/src/warp.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp
 
 CMakeFiles/warptest.dir/src/warp.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/warptest.dir/src/warp.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp > CMakeFiles/warptest.dir/src/warp.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp > CMakeFiles/warptest.dir/src/warp.cpp.i
 
 CMakeFiles/warptest.dir/src/warp.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/warptest.dir/src/warp.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp -o CMakeFiles/warptest.dir/src/warp.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp -o CMakeFiles/warptest.dir/src/warp.cpp.s
 
 CMakeFiles/warptest.dir/src/warptest.cpp.o: CMakeFiles/warptest.dir/flags.make
-CMakeFiles/warptest.dir/src/warptest.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warptest.cpp
+CMakeFiles/warptest.dir/src/warptest.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warptest.cpp
 CMakeFiles/warptest.dir/src/warptest.cpp.o: CMakeFiles/warptest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/warptest.dir/src/warptest.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/warptest.cpp.o -MF CMakeFiles/warptest.dir/src/warptest.cpp.o.d -o CMakeFiles/warptest.dir/src/warptest.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warptest.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/warptest.dir/src/warptest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/warptest.cpp.o -MF CMakeFiles/warptest.dir/src/warptest.cpp.o.d -o CMakeFiles/warptest.dir/src/warptest.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warptest.cpp
 
 CMakeFiles/warptest.dir/src/warptest.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/warptest.dir/src/warptest.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warptest.cpp > CMakeFiles/warptest.dir/src/warptest.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warptest.cpp > CMakeFiles/warptest.dir/src/warptest.cpp.i
 
 CMakeFiles/warptest.dir/src/warptest.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/warptest.dir/src/warptest.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warptest.cpp -o CMakeFiles/warptest.dir/src/warptest.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warptest.cpp -o CMakeFiles/warptest.dir/src/warptest.cpp.s
 
 CMakeFiles/warptest.dir/src/microfacet.cpp.o: CMakeFiles/warptest.dir/flags.make
-CMakeFiles/warptest.dir/src/microfacet.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp
+CMakeFiles/warptest.dir/src/microfacet.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp
 CMakeFiles/warptest.dir/src/microfacet.cpp.o: CMakeFiles/warptest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/warptest.dir/src/microfacet.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/microfacet.cpp.o -MF CMakeFiles/warptest.dir/src/microfacet.cpp.o.d -o CMakeFiles/warptest.dir/src/microfacet.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/warptest.dir/src/microfacet.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/microfacet.cpp.o -MF CMakeFiles/warptest.dir/src/microfacet.cpp.o.d -o CMakeFiles/warptest.dir/src/microfacet.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp
 
 CMakeFiles/warptest.dir/src/microfacet.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/warptest.dir/src/microfacet.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp > CMakeFiles/warptest.dir/src/microfacet.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp > CMakeFiles/warptest.dir/src/microfacet.cpp.i
 
 CMakeFiles/warptest.dir/src/microfacet.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/warptest.dir/src/microfacet.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp -o CMakeFiles/warptest.dir/src/microfacet.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp -o CMakeFiles/warptest.dir/src/microfacet.cpp.s
 
 CMakeFiles/warptest.dir/src/reflectance.cpp.o: CMakeFiles/warptest.dir/flags.make
-CMakeFiles/warptest.dir/src/reflectance.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp
+CMakeFiles/warptest.dir/src/reflectance.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp
 CMakeFiles/warptest.dir/src/reflectance.cpp.o: CMakeFiles/warptest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/warptest.dir/src/reflectance.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/reflectance.cpp.o -MF CMakeFiles/warptest.dir/src/reflectance.cpp.o.d -o CMakeFiles/warptest.dir/src/reflectance.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/warptest.dir/src/reflectance.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/reflectance.cpp.o -MF CMakeFiles/warptest.dir/src/reflectance.cpp.o.d -o CMakeFiles/warptest.dir/src/reflectance.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp
 
 CMakeFiles/warptest.dir/src/reflectance.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/warptest.dir/src/reflectance.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp > CMakeFiles/warptest.dir/src/reflectance.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp > CMakeFiles/warptest.dir/src/reflectance.cpp.i
 
 CMakeFiles/warptest.dir/src/reflectance.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/warptest.dir/src/reflectance.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp -o CMakeFiles/warptest.dir/src/reflectance.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp -o CMakeFiles/warptest.dir/src/reflectance.cpp.s
 
 CMakeFiles/warptest.dir/src/object.cpp.o: CMakeFiles/warptest.dir/flags.make
-CMakeFiles/warptest.dir/src/object.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp
+CMakeFiles/warptest.dir/src/object.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp
 CMakeFiles/warptest.dir/src/object.cpp.o: CMakeFiles/warptest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/warptest.dir/src/object.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/object.cpp.o -MF CMakeFiles/warptest.dir/src/object.cpp.o.d -o CMakeFiles/warptest.dir/src/object.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/warptest.dir/src/object.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/object.cpp.o -MF CMakeFiles/warptest.dir/src/object.cpp.o.d -o CMakeFiles/warptest.dir/src/object.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp
 
 CMakeFiles/warptest.dir/src/object.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/warptest.dir/src/object.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp > CMakeFiles/warptest.dir/src/object.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp > CMakeFiles/warptest.dir/src/object.cpp.i
 
 CMakeFiles/warptest.dir/src/object.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/warptest.dir/src/object.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp -o CMakeFiles/warptest.dir/src/object.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp -o CMakeFiles/warptest.dir/src/object.cpp.s
 
 CMakeFiles/warptest.dir/src/proplist.cpp.o: CMakeFiles/warptest.dir/flags.make
-CMakeFiles/warptest.dir/src/proplist.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp
+CMakeFiles/warptest.dir/src/proplist.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp
 CMakeFiles/warptest.dir/src/proplist.cpp.o: CMakeFiles/warptest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/warptest.dir/src/proplist.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/proplist.cpp.o -MF CMakeFiles/warptest.dir/src/proplist.cpp.o.d -o CMakeFiles/warptest.dir/src/proplist.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/warptest.dir/src/proplist.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/proplist.cpp.o -MF CMakeFiles/warptest.dir/src/proplist.cpp.o.d -o CMakeFiles/warptest.dir/src/proplist.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp
 
 CMakeFiles/warptest.dir/src/proplist.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/warptest.dir/src/proplist.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp > CMakeFiles/warptest.dir/src/proplist.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp > CMakeFiles/warptest.dir/src/proplist.cpp.i
 
 CMakeFiles/warptest.dir/src/proplist.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/warptest.dir/src/proplist.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp -o CMakeFiles/warptest.dir/src/proplist.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp -o CMakeFiles/warptest.dir/src/proplist.cpp.s
 
 CMakeFiles/warptest.dir/src/common.cpp.o: CMakeFiles/warptest.dir/flags.make
-CMakeFiles/warptest.dir/src/common.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp
+CMakeFiles/warptest.dir/src/common.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp
 CMakeFiles/warptest.dir/src/common.cpp.o: CMakeFiles/warptest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/warptest.dir/src/common.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/common.cpp.o -MF CMakeFiles/warptest.dir/src/common.cpp.o.d -o CMakeFiles/warptest.dir/src/common.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/warptest.dir/src/common.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/warptest.dir/src/common.cpp.o -MF CMakeFiles/warptest.dir/src/common.cpp.o.d -o CMakeFiles/warptest.dir/src/common.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp
 
 CMakeFiles/warptest.dir/src/common.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/warptest.dir/src/common.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp > CMakeFiles/warptest.dir/src/common.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp > CMakeFiles/warptest.dir/src/common.cpp.i
 
 CMakeFiles/warptest.dir/src/common.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/warptest.dir/src/common.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp -o CMakeFiles/warptest.dir/src/common.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp -o CMakeFiles/warptest.dir/src/common.cpp.s
 
 # Object files for target warptest
 warptest_OBJECTS = \
@@ -191,7 +191,7 @@ warptest: CMakeFiles/warptest.dir/build.make
 warptest: ext_build/tbb/libtbb_static.a
 warptest: ext_build/nanogui/libnanogui.a
 warptest: CMakeFiles/warptest.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable warptest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable warptest"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/warptest.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -203,6 +203,6 @@ CMakeFiles/warptest.dir/clean:
 .PHONY : CMakeFiles/warptest.dir/clean
 
 CMakeFiles/warptest.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/warptest.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/warptest.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/warptest.dir/depend
 

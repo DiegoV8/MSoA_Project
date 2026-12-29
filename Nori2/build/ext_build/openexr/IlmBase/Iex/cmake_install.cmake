@@ -1,4 +1,4 @@
-# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex
+# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -43,24 +43,24 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Iex/libIex.a")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Iex/libIex.a")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Iex/CMakeFiles/Iex.dir/install-cxx-module-bmi-Release.cmake" OPTIONAL)
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Iex/CMakeFiles/Iex.dir/install-cxx-module-bmi-Release.cmake" OPTIONAL)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/OpenEXR" TYPE FILE FILES
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexBaseExc.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexMathExc.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexThrowErrnoExc.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexErrnoExc.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexMacros.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/Iex.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexNamespace.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexExport.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Iex/IexForward.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexBaseExc.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexMathExc.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexThrowErrnoExc.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexErrnoExc.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexMacros.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/Iex.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexNamespace.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexExport.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Iex/IexForward.h"
     )
 endif()
 

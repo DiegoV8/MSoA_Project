@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Include any dependencies generated for this target.
 include ext_build/nanogui/CMakeFiles/nanogui.dir/depend.make
@@ -74,51 +74,51 @@ nanogui_OBJECTS =
 
 # External object files for target nanogui
 nanogui_EXTERNAL_OBJECTS = \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/ext/nanovg/src/nanovg.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/nanogui_resources.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/glutil.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/common.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/widget.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/theme.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/layout.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/screen.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/label.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/window.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/popup.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/checkbox.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/button.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/popupbutton.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/combobox.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/progressbar.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/slider.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/messagedialog.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/textbox.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/imagepanel.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/imageview.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/vscrollpanel.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/colorwheel.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/colorpicker.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/graph.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/stackedwidget.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/tabheader.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/tabwidget.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/glcanvas.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/serializer.cpp.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/context.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/init.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/input.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/monitor.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/vulkan.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/window.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_init.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_monitor.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_window.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/xkb_unicode.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/linux_joystick.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_time.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_tls.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/glx_context.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o"
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/ext/nanovg/src/nanovg.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/nanogui_resources.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/glutil.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/common.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/widget.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/theme.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/layout.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/screen.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/label.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/window.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/popup.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/checkbox.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/button.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/popupbutton.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/combobox.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/progressbar.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/slider.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/messagedialog.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/textbox.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/imagepanel.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/imageview.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/vscrollpanel.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/colorwheel.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/colorpicker.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/graph.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/stackedwidget.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/tabheader.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/tabwidget.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/glcanvas.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui-obj.dir/src/serializer.cpp.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/context.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/init.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/input.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/monitor.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/vulkan.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/window.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_init.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_monitor.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_window.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/xkb_unicode.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/linux_joystick.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_time.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_tls.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/glx_context.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o"
 
 ext_build/nanogui/libnanogui.a: ext_build/nanogui/CMakeFiles/nanogui-obj.dir/ext/nanovg/src/nanovg.c.o
 ext_build/nanogui/libnanogui.a: ext_build/nanogui/CMakeFiles/nanogui-obj.dir/nanogui_resources.cpp.o
@@ -167,19 +167,19 @@ ext_build/nanogui/libnanogui.a: ext_build/nanogui/ext_build/glfw/src/CMakeFiles/
 ext_build/nanogui/libnanogui.a: ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o
 ext_build/nanogui/libnanogui.a: ext_build/nanogui/CMakeFiles/nanogui.dir/build.make
 ext_build/nanogui/libnanogui.a: ext_build/nanogui/CMakeFiles/nanogui.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Linking CXX static library libnanogui.a"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui && $(CMAKE_COMMAND) -P CMakeFiles/nanogui.dir/cmake_clean_target.cmake
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/nanogui.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Linking CXX static library libnanogui.a"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui && $(CMAKE_COMMAND) -P CMakeFiles/nanogui.dir/cmake_clean_target.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/nanogui.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 ext_build/nanogui/CMakeFiles/nanogui.dir/build: ext_build/nanogui/libnanogui.a
 .PHONY : ext_build/nanogui/CMakeFiles/nanogui.dir/build
 
 ext_build/nanogui/CMakeFiles/nanogui.dir/clean:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui && $(CMAKE_COMMAND) -P CMakeFiles/nanogui.dir/cmake_clean.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui && $(CMAKE_COMMAND) -P CMakeFiles/nanogui.dir/cmake_clean.cmake
 .PHONY : ext_build/nanogui/CMakeFiles/nanogui.dir/clean
 
 ext_build/nanogui/CMakeFiles/nanogui.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/CMakeFiles/nanogui.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : ext_build/nanogui/CMakeFiles/nanogui.dir/depend
 

@@ -7,7 +7,7 @@ events:
       - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
-      The system is: Linux - 7.0.0-30-generic - x86_64
+      The system is: Linux - 7.0.0-44-generic - x86_64
   -
     kind: "message-v1"
     backtrace:
@@ -17,7 +17,7 @@ events:
       - "CMakeLists.txt:2 (project)"
     message: |
       Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
-      Compiler: /usr/bin/gcc-12 
+      Compiler: /usr/bin/cc 
       Build flags: 
       Id flags:  
       
@@ -28,7 +28,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/3.28.3/CompilerIdC/a.out
+        /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/3.28.3/CompilerIdC/a.out
       
   -
     kind: "message-v1"
@@ -39,8 +39,8 @@ events:
       - "CMakeLists.txt:2 (project)"
     message: |
       Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
-      Compiler: /usr/bin/g++-12 
-      Build flags: 
+      Compiler: /usr/bin/c++ 
+      Build flags: -Wno-changes-meaning
       Id flags:  
       
       The output was:
@@ -50,7 +50,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+        /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
       
   -
     kind: "try_compile-v1"
@@ -61,8 +61,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kZC1JN"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kZC1JN"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-G31xaf"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-G31xaf"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -70,68 +70,65 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kZC1JN'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-G31xaf'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b3df4/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_b3df4.dir/build.make CMakeFiles/cmTC_b3df4.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kZC1JN'
-        Building C object CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o
-        /usr/bin/gcc-12   -v -o CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c7bc3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c7bc3.dir/build.make CMakeFiles/cmTC_c7bc3.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-G31xaf'
+        Building C object CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
         Using built-in specs.
-        COLLECT_GCC=/usr/bin/gcc-12
+        COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
         OFFLOAD_TARGET_DEFAULT=1
         Target: x86_64-linux-gnu
-        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b3df4.dir/'
-         /usr/lib/gcc/x86_64-linux-gnu/12/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_b3df4.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccVcCZcX.s
-        GNU C17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)
-        	compiled by GNU C version 12.4.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c7bc3.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_c7bc3.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc6YqNJ8.s
+        GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
         ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
         #include "..." search starts here:
         #include <...> search starts here:
-         /usr/lib/gcc/x86_64-linux-gnu/12/include
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
          /usr/local/include
          /usr/include/x86_64-linux-gnu
          /usr/include
         End of search list.
-        GNU C17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)
-        	compiled by GNU C version 12.4.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
-        
-        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        Compiler executable checksum: d5116aac85c50925c00ab962e20207de
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b3df4.dir/'
-         as -v --64 -o CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o /tmp/ccVcCZcX.s
+        Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c7bc3.dir/'
+         as -v --64 -o CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o /tmp/cc6YqNJ8.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
-        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_b3df4
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b3df4.dir/link.txt --verbose=1
-        /usr/bin/gcc-12  -v -rdynamic CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o -o cmTC_b3df4 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_c7bc3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c7bc3.dir/link.txt --verbose=1
+        /usr/bin/cc  -v -rdynamic CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o -o cmTC_c7bc3 
         Using built-in specs.
-        COLLECT_GCC=/usr/bin/gcc-12
-        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
         OFFLOAD_TARGET_DEFAULT=1
         Target: x86_64-linux-gnu
-        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) 
-        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_b3df4' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b3df4.'
-         /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2IPYyL.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b3df4 /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_b3df4' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b3df4.'
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kZC1JN'
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_c7bc3' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c7bc3.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cccbev2n.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c7bc3 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_c7bc3' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c7bc3.'
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-G31xaf'
         
       exitCode: 0
   -
@@ -144,16 +141,16 @@ events:
       Parsed C implicit include dir info: rv=done
         found start of include info
         found start of implicit include info
-          add: [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
           add: [/usr/local/include]
           add: [/usr/include/x86_64-linux-gnu]
           add: [/usr/include]
         end of search list found
-        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/12/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
         collapse include dir [/usr/local/include] ==> [/usr/local/include]
         collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
         collapse include dir [/usr/include] ==> [/usr/include]
-        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/12/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
       
       
   -
@@ -165,71 +162,68 @@ events:
     message: |
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kZC1JN']
+        ignore line: [Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-G31xaf']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b3df4/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_b3df4.dir/build.make CMakeFiles/cmTC_b3df4.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kZC1JN']
-        ignore line: [Building C object CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/gcc-12   -v -o CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c7bc3/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_c7bc3.dir/build.make CMakeFiles/cmTC_c7bc3.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-G31xaf']
+        ignore line: [Building C object CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/usr/bin/gcc-12]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
         ignore line: [OFFLOAD_TARGET_DEFAULT=1]
         ignore line: [Target: x86_64-linux-gnu]
-        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b3df4.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_b3df4.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccVcCZcX.s]
-        ignore line: [GNU C17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)]
-        ignore line: [	compiled by GNU C version 12.4.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c7bc3.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_c7bc3.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc6YqNJ8.s]
+        ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
         ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
         ignore line: [#include "..." search starts here:]
         ignore line: [#include <...> search starts here:]
-        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/include]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
         ignore line: [ /usr/local/include]
         ignore line: [ /usr/include/x86_64-linux-gnu]
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
-        ignore line: [GNU C17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)]
-        ignore line: [	compiled by GNU C version 12.4.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
-        ignore line: []
-        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [Compiler executable checksum: d5116aac85c50925c00ab962e20207de]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b3df4.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o /tmp/ccVcCZcX.s]
+        ignore line: [Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c7bc3.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o /tmp/cc6YqNJ8.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_b3df4]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b3df4.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/gcc-12  -v -rdynamic CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o -o cmTC_b3df4 ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_c7bc3]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c7bc3.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v -rdynamic CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o -o cmTC_c7bc3 ]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/usr/bin/gcc-12]
-        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
         ignore line: [OFFLOAD_TARGET_DEFAULT=1]
         ignore line: [Target: x86_64-linux-gnu]
-        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) ]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_b3df4' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b3df4.']
-        link line: [ /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2IPYyL.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b3df4 /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/collect2] ==> ignore
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_c7bc3' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c7bc3.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cccbev2n.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c7bc3 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so] ==> ignore
-          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cc2IPYyL.res] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cccbev2n.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -248,19 +242,19 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_b3df4] ==> ignore
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib]
+          arg [cmTC_c7bc3] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
           arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
           arg [-L/lib/../lib] ==> dir [/lib/../lib]
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..]
-          arg [CMakeFiles/cmTC_b3df4.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_c7bc3.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -272,22 +266,22 @@ events:
           arg [--as-needed] ==> ignore
           arg [-lgcc_s] ==> lib [gcc_s]
           arg [--pop-state] ==> ignore
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12] ==> [/usr/lib/gcc/x86_64-linux-gnu/12]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> [/usr/lib]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
         collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
         collapse library dir [/lib/../lib] ==> [/lib]
         collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
         collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
         implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
-        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
-        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/12;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
         implicit fwks: []
       
       
@@ -300,81 +294,78 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lzgEu0"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lzgEu0"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ykplaz"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ykplaz"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS: "-Wno-changes-meaning"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lzgEu0'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ykplaz'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1bc68/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_1bc68.dir/build.make CMakeFiles/cmTC_1bc68.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lzgEu0'
-        Building CXX object CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/g++-12   -v -o CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f7b84/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f7b84.dir/build.make CMakeFiles/cmTC_f7b84.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ykplaz'
+        Building CXX object CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -Wno-changes-meaning    -v -o CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
-        COLLECT_GCC=/usr/bin/g++-12
+        COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
         OFFLOAD_TARGET_DEFAULT=1
         Target: x86_64-linux-gnu
-        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1bc68.dir/'
-         /usr/lib/gcc/x86_64-linux-gnu/12/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_1bc68.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc0XlP50.s
-        GNU C++17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)
-        	compiled by GNU C version 12.4.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-o' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f7b84.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f7b84.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -Wno-changes-meaning -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cccxOdSm.s
+        GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/12"
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"
         ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
         #include "..." search starts here:
         #include <...> search starts here:
-         /usr/include/c++/12
-         /usr/include/x86_64-linux-gnu/c++/12
-         /usr/include/c++/12/backward
-         /usr/lib/gcc/x86_64-linux-gnu/12/include
+         /usr/include/c++/13
+         /usr/include/x86_64-linux-gnu/c++/13
+         /usr/include/c++/13/backward
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
          /usr/local/include
          /usr/include/x86_64-linux-gnu
          /usr/include
         End of search list.
-        GNU C++17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)
-        	compiled by GNU C version 12.4.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
-        
-        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        Compiler executable checksum: 14a79cff496ee8965fa5d116dc00d6b4
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1bc68.dir/'
-         as -v --64 -o CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc0XlP50.s
+        Compiler executable checksum: 7896445e4990772fdae9dc0659a99266
+        COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-o' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f7b84.dir/'
+         as -v --64 -o CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o /tmp/cccxOdSm.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
-        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_1bc68
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1bc68.dir/link.txt --verbose=1
-        /usr/bin/g++-12  -v -rdynamic CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1bc68 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-o' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_f7b84
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f7b84.dir/link.txt --verbose=1
+        /usr/bin/c++ -Wno-changes-meaning   -v -rdynamic CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_f7b84 
         Using built-in specs.
-        COLLECT_GCC=/usr/bin/g++-12
-        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
         OFFLOAD_TARGET_DEFAULT=1
         Target: x86_64-linux-gnu
-        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) 
-        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_1bc68' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1bc68.'
-         /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/ccKUX6WH.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_1bc68 /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_1bc68' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1bc68.'
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lzgEu0'
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-rdynamic' '-o' 'cmTC_f7b84' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f7b84.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccASUa61.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_f7b84 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-rdynamic' '-o' 'cmTC_f7b84' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f7b84.'
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ykplaz'
         
       exitCode: 0
   -
@@ -387,22 +378,22 @@ events:
       Parsed CXX implicit include dir info: rv=done
         found start of include info
         found start of implicit include info
-          add: [/usr/include/c++/12]
-          add: [/usr/include/x86_64-linux-gnu/c++/12]
-          add: [/usr/include/c++/12/backward]
-          add: [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+          add: [/usr/include/c++/13]
+          add: [/usr/include/x86_64-linux-gnu/c++/13]
+          add: [/usr/include/c++/13/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
           add: [/usr/local/include]
           add: [/usr/include/x86_64-linux-gnu]
           add: [/usr/include]
         end of search list found
-        collapse include dir [/usr/include/c++/12] ==> [/usr/include/c++/12]
-        collapse include dir [/usr/include/x86_64-linux-gnu/c++/12] ==> [/usr/include/x86_64-linux-gnu/c++/12]
-        collapse include dir [/usr/include/c++/12/backward] ==> [/usr/include/c++/12/backward]
-        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/12/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/12/include]
+        collapse include dir [/usr/include/c++/13] ==> [/usr/include/c++/13]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/13] ==> [/usr/include/x86_64-linux-gnu/c++/13]
+        collapse include dir [/usr/include/c++/13/backward] ==> [/usr/include/c++/13/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
         collapse include dir [/usr/local/include] ==> [/usr/local/include]
         collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
         collapse include dir [/usr/include] ==> [/usr/include]
-        implicit include dirs: [/usr/include/c++/12;/usr/include/x86_64-linux-gnu/c++/12;/usr/include/c++/12/backward;/usr/lib/gcc/x86_64-linux-gnu/12/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+        implicit include dirs: [/usr/include/c++/13;/usr/include/x86_64-linux-gnu/c++/13;/usr/include/c++/13/backward;/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
       
       
   -
@@ -414,75 +405,72 @@ events:
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lzgEu0']
+        ignore line: [Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ykplaz']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1bc68/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_1bc68.dir/build.make CMakeFiles/cmTC_1bc68.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lzgEu0']
-        ignore line: [Building CXX object CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/g++-12   -v -o CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f7b84/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_f7b84.dir/build.make CMakeFiles/cmTC_f7b84.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ykplaz']
+        ignore line: [Building CXX object CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -Wno-changes-meaning    -v -o CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/usr/bin/g++-12]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
         ignore line: [OFFLOAD_TARGET_DEFAULT=1]
         ignore line: [Target: x86_64-linux-gnu]
-        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1bc68.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_1bc68.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc0XlP50.s]
-        ignore line: [GNU C++17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)]
-        ignore line: [	compiled by GNU C version 12.4.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-o' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f7b84.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f7b84.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -Wno-changes-meaning -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cccxOdSm.s]
+        ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/12"]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"]
         ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/include-fixed"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/12/../../../../x86_64-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
         ignore line: [#include "..." search starts here:]
         ignore line: [#include <...> search starts here:]
-        ignore line: [ /usr/include/c++/12]
-        ignore line: [ /usr/include/x86_64-linux-gnu/c++/12]
-        ignore line: [ /usr/include/c++/12/backward]
-        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/12/include]
+        ignore line: [ /usr/include/c++/13]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/13]
+        ignore line: [ /usr/include/c++/13/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
         ignore line: [ /usr/local/include]
         ignore line: [ /usr/include/x86_64-linux-gnu]
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
-        ignore line: [GNU C++17 (Ubuntu 12.4.0-2ubuntu1~24.04.1) version 12.4.0 (x86_64-linux-gnu)]
-        ignore line: [	compiled by GNU C version 12.4.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
-        ignore line: []
-        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [Compiler executable checksum: 14a79cff496ee8965fa5d116dc00d6b4]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1bc68.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc0XlP50.s]
+        ignore line: [Compiler executable checksum: 7896445e4990772fdae9dc0659a99266]
+        ignore line: [COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-o' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f7b84.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o /tmp/cccxOdSm.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_1bc68]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1bc68.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/g++-12  -v -rdynamic CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1bc68 ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-o' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_f7b84]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f7b84.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++ -Wno-changes-meaning   -v -rdynamic CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_f7b84 ]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/usr/bin/g++-12]
-        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
         ignore line: [OFFLOAD_TARGET_DEFAULT=1]
         ignore line: [Target: x86_64-linux-gnu]
-        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 12.4.0-2ubuntu1~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-12-DveB6a/gcc-12-12.4.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 12.4.0 (Ubuntu 12.4.0-2ubuntu1~24.04.1) ]
-        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/12/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/12/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_1bc68' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1bc68.']
-        link line: [ /usr/lib/gcc/x86_64-linux-gnu/12/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper -plugin-opt=-fresolution=/tmp/ccKUX6WH.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_1bc68 /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/12 -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/12/../../.. CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/collect2] ==> ignore
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-Wno-changes-meaning' '-v' '-rdynamic' '-o' 'cmTC_f7b84' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f7b84.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccASUa61.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_f7b84 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/liblto_plugin.so] ==> ignore
-          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/12/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccKUX6WH.res] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccASUa61.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -501,19 +489,19 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_1bc68] ==> ignore
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib]
+          arg [cmTC_f7b84] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
           arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
           arg [-L/lib/../lib] ==> dir [/lib/../lib]
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..]
-          arg [CMakeFiles/cmTC_1bc68.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_f7b84.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -521,22 +509,22 @@ events:
           arg [-lc] ==> lib [c]
           arg [-lgcc_s] ==> lib [gcc_s]
           arg [-lgcc] ==> lib [gcc]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12] ==> [/usr/lib/gcc/x86_64-linux-gnu/12]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../../../lib] ==> [/usr/lib]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
         collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
         collapse library dir [/lib/../lib] ==> [/lib]
         collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
         collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/12/../../..] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
         implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
-        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/12/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
-        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/12;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
         implicit fwks: []
       
       
@@ -550,26 +538,26 @@ events:
     checks:
       - "Performing Test HAS_CPP14_FLAG"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-GWZ9HW"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-GWZ9HW"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-XKEjL1"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-XKEjL1"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS: "-Wno-changes-meaning"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "HAS_CPP14_FLAG"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-GWZ9HW'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-XKEjL1'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6a0df/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_6a0df.dir/build.make CMakeFiles/cmTC_6a0df.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-GWZ9HW'
-        Building CXX object CMakeFiles/cmTC_6a0df.dir/src.cxx.o
-        /usr/bin/g++-12 -DHAS_CPP14_FLAG  -std=c++14 -o CMakeFiles/cmTC_6a0df.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-GWZ9HW/src.cxx
-        Linking CXX executable cmTC_6a0df
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6a0df.dir/link.txt --verbose=1
-        /usr/bin/g++-12 -rdynamic CMakeFiles/cmTC_6a0df.dir/src.cxx.o -o cmTC_6a0df 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-GWZ9HW'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0c748/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0c748.dir/build.make CMakeFiles/cmTC_0c748.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-XKEjL1'
+        Building CXX object CMakeFiles/cmTC_0c748.dir/src.cxx.o
+        /usr/bin/c++ -DHAS_CPP14_FLAG  -Wno-changes-meaning    -std=c++14 -o CMakeFiles/cmTC_0c748.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-XKEjL1/src.cxx
+        Linking CXX executable cmTC_0c748
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0c748.dir/link.txt --verbose=1
+        /usr/bin/c++ -Wno-changes-meaning  -rdynamic CMakeFiles/cmTC_0c748.dir/src.cxx.o -o cmTC_0c748 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-XKEjL1'
         
       exitCode: 0
   -
@@ -582,26 +570,26 @@ events:
     checks:
       - "Performing Test HAS_CPP11_FLAG"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tcdbon"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tcdbon"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ZDBBfA"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ZDBBfA"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS: "-Wno-changes-meaning"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "HAS_CPP11_FLAG"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tcdbon'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ZDBBfA'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8582f/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_8582f.dir/build.make CMakeFiles/cmTC_8582f.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tcdbon'
-        Building CXX object CMakeFiles/cmTC_8582f.dir/src.cxx.o
-        /usr/bin/g++-12 -DHAS_CPP11_FLAG  -std=c++11 -o CMakeFiles/cmTC_8582f.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tcdbon/src.cxx
-        Linking CXX executable cmTC_8582f
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8582f.dir/link.txt --verbose=1
-        /usr/bin/g++-12 -rdynamic CMakeFiles/cmTC_8582f.dir/src.cxx.o -o cmTC_8582f 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tcdbon'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_aab32/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_aab32.dir/build.make CMakeFiles/cmTC_aab32.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ZDBBfA'
+        Building CXX object CMakeFiles/cmTC_aab32.dir/src.cxx.o
+        /usr/bin/c++ -DHAS_CPP11_FLAG  -Wno-changes-meaning    -std=c++11 -o CMakeFiles/cmTC_aab32.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ZDBBfA/src.cxx
+        Linking CXX executable cmTC_aab32
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_aab32.dir/link.txt --verbose=1
+        /usr/bin/c++ -Wno-changes-meaning  -rdynamic CMakeFiles/cmTC_aab32.dir/src.cxx.o -o cmTC_aab32 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ZDBBfA'
         
       exitCode: 0
   -
@@ -613,26 +601,26 @@ events:
     checks:
       - "Performing Test HAVE_GCC_INLINE_ASM_AVX"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ijtAlP"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ijtAlP"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-YyT05f"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-YyT05f"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: " -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated"
+      CMAKE_CXX_FLAGS: "-Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "HAVE_GCC_INLINE_ASM_AVX"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ijtAlP'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-YyT05f'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_114f6/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_114f6.dir/build.make CMakeFiles/cmTC_114f6.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ijtAlP'
-        Building CXX object CMakeFiles/cmTC_114f6.dir/src.cxx.o
-        /usr/bin/g++-12 -DHAVE_GCC_INLINE_ASM_AVX  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -o CMakeFiles/cmTC_114f6.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ijtAlP/src.cxx
-        Linking CXX executable cmTC_114f6
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_114f6.dir/link.txt --verbose=1
-        /usr/bin/g++-12  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -rdynamic CMakeFiles/cmTC_114f6.dir/src.cxx.o -o cmTC_114f6 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ijtAlP'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cd3ad/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cd3ad.dir/build.make CMakeFiles/cmTC_cd3ad.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-YyT05f'
+        Building CXX object CMakeFiles/cmTC_cd3ad.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_GCC_INLINE_ASM_AVX  -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -o CMakeFiles/cmTC_cd3ad.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-YyT05f/src.cxx
+        Linking CXX executable cmTC_cd3ad
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cd3ad.dir/link.txt --verbose=1
+        /usr/bin/c++ -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -rdynamic CMakeFiles/cmTC_cd3ad.dir/src.cxx.o -o cmTC_cd3ad 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-YyT05f'
         
       exitCode: 0
   -
@@ -644,26 +632,26 @@ events:
     checks:
       - "Performing Test HAVE_SYSCONF_NPROCESSORS_ONLN"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1J9FeU"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1J9FeU"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ostRa6"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ostRa6"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: " -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated"
+      CMAKE_CXX_FLAGS: "-Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "HAVE_SYSCONF_NPROCESSORS_ONLN"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1J9FeU'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ostRa6'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5c8f4/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_5c8f4.dir/build.make CMakeFiles/cmTC_5c8f4.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1J9FeU'
-        Building CXX object CMakeFiles/cmTC_5c8f4.dir/src.cxx.o
-        /usr/bin/g++-12 -DHAVE_SYSCONF_NPROCESSORS_ONLN  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -o CMakeFiles/cmTC_5c8f4.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1J9FeU/src.cxx
-        Linking CXX executable cmTC_5c8f4
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5c8f4.dir/link.txt --verbose=1
-        /usr/bin/g++-12  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -rdynamic CMakeFiles/cmTC_5c8f4.dir/src.cxx.o -o cmTC_5c8f4 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1J9FeU'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_95ab5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_95ab5.dir/build.make CMakeFiles/cmTC_95ab5.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ostRa6'
+        Building CXX object CMakeFiles/cmTC_95ab5.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_SYSCONF_NPROCESSORS_ONLN  -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -o CMakeFiles/cmTC_95ab5.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ostRa6/src.cxx
+        Linking CXX executable cmTC_95ab5
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_95ab5.dir/link.txt --verbose=1
+        /usr/bin/c++ -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0 -Wno-unused-result -Wno-deprecated  -rdynamic CMakeFiles/cmTC_95ab5.dir/src.cxx.o -o cmTC_95ab5 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ostRa6'
         
       exitCode: 0
   -
@@ -676,26 +664,26 @@ events:
     checks:
       - "Performing Test SUPPORTS_STDCXX11"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-k8YQAT"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-k8YQAT"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kMhpxP"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kMhpxP"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: " -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0"
+      CMAKE_CXX_FLAGS: "-Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "SUPPORTS_STDCXX11"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-k8YQAT'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kMhpxP'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4d4e8/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_4d4e8.dir/build.make CMakeFiles/cmTC_4d4e8.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-k8YQAT'
-        Building CXX object CMakeFiles/cmTC_4d4e8.dir/src.cxx.o
-        /usr/bin/g++-12 -DSUPPORTS_STDCXX11  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0    -std=c++11 -o CMakeFiles/cmTC_4d4e8.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-k8YQAT/src.cxx
-        Linking CXX executable cmTC_4d4e8
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4d4e8.dir/link.txt --verbose=1
-        /usr/bin/g++-12  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0  -rdynamic CMakeFiles/cmTC_4d4e8.dir/src.cxx.o -o cmTC_4d4e8 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-k8YQAT'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6a7f8/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6a7f8.dir/build.make CMakeFiles/cmTC_6a7f8.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kMhpxP'
+        Building CXX object CMakeFiles/cmTC_6a7f8.dir/src.cxx.o
+        /usr/bin/c++ -DSUPPORTS_STDCXX11  -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0    -std=c++11 -o CMakeFiles/cmTC_6a7f8.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kMhpxP/src.cxx
+        Linking CXX executable cmTC_6a7f8
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6a7f8.dir/link.txt --verbose=1
+        /usr/bin/c++ -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0  -rdynamic CMakeFiles/cmTC_6a7f8.dir/src.cxx.o -o cmTC_6a7f8 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-kMhpxP'
         
       exitCode: 0
   -
@@ -708,26 +696,26 @@ events:
     checks:
       - "Performing Test SUPPORTS_MRTM"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1sWFOI"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1sWFOI"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-awrqdH"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-awrqdH"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: "-std=c++11  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0"
+      CMAKE_CXX_FLAGS: "-std=c++11 -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "SUPPORTS_MRTM"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1sWFOI'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-awrqdH'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4aef0/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_4aef0.dir/build.make CMakeFiles/cmTC_4aef0.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1sWFOI'
-        Building CXX object CMakeFiles/cmTC_4aef0.dir/src.cxx.o
-        /usr/bin/g++-12 -DSUPPORTS_MRTM  -std=c++11  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0    -mrtm -Werror -o CMakeFiles/cmTC_4aef0.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1sWFOI/src.cxx
-        Linking CXX executable cmTC_4aef0
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4aef0.dir/link.txt --verbose=1
-        /usr/bin/g++-12 -std=c++11  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0  -rdynamic CMakeFiles/cmTC_4aef0.dir/src.cxx.o -o cmTC_4aef0 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-1sWFOI'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1e7d6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1e7d6.dir/build.make CMakeFiles/cmTC_1e7d6.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-awrqdH'
+        Building CXX object CMakeFiles/cmTC_1e7d6.dir/src.cxx.o
+        /usr/bin/c++ -DSUPPORTS_MRTM  -std=c++11 -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0    -mrtm -Werror -o CMakeFiles/cmTC_1e7d6.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-awrqdH/src.cxx
+        Linking CXX executable cmTC_1e7d6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e7d6.dir/link.txt --verbose=1
+        /usr/bin/c++ -std=c++11 -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0  -rdynamic CMakeFiles/cmTC_1e7d6.dir/src.cxx.o -o cmTC_1e7d6 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-awrqdH'
         
       exitCode: 0
   -
@@ -740,26 +728,26 @@ events:
     checks:
       - "Performing Test SUPPORTS_FLIFETIME"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-K01opW"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-K01opW"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-olrBIw"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-olrBIw"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: "-mrtm -std=c++11  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0"
+      CMAKE_CXX_FLAGS: "-mrtm -std=c++11 -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0"
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "SUPPORTS_FLIFETIME"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-K01opW'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-olrBIw'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b5172/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_b5172.dir/build.make CMakeFiles/cmTC_b5172.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-K01opW'
-        Building CXX object CMakeFiles/cmTC_b5172.dir/src.cxx.o
-        /usr/bin/g++-12 -DSUPPORTS_FLIFETIME  -mrtm -std=c++11  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0    -flifetime-dse=1 -o CMakeFiles/cmTC_b5172.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-K01opW/src.cxx
-        Linking CXX executable cmTC_b5172
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b5172.dir/link.txt --verbose=1
-        /usr/bin/g++-12 -mrtm -std=c++11  -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0  -rdynamic CMakeFiles/cmTC_b5172.dir/src.cxx.o -o cmTC_b5172 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-K01opW'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_952ff/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_952ff.dir/build.make CMakeFiles/cmTC_952ff.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-olrBIw'
+        Building CXX object CMakeFiles/cmTC_952ff.dir/src.cxx.o
+        /usr/bin/c++ -DSUPPORTS_FLIFETIME  -mrtm -std=c++11 -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0    -flifetime-dse=1 -o CMakeFiles/cmTC_952ff.dir/src.cxx.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-olrBIw/src.cxx
+        Linking CXX executable cmTC_952ff
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_952ff.dir/link.txt --verbose=1
+        /usr/bin/c++ -mrtm -std=c++11 -Wno-changes-meaning -std=c++14 -fvisibility=hidden -Wno-deprecated-declarations -Wno-misleading-indentation -Wformat-truncation=0 -Wno-int-in-bool-context -Wimplicit-fallthrough=0  -rdynamic CMakeFiles/cmTC_952ff.dir/src.cxx.o -o cmTC_952ff 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-olrBIw'
         
       exitCode: 0
   -
@@ -773,27 +761,27 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-8gLgVL"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-8gLgVL"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tr7n8u"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tr7n8u"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_EXE_LINKER_FLAGS: ""
-      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/CMake/modules"
+      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-8gLgVL'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tr7n8u'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e94cc/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_e94cc.dir/build.make CMakeFiles/cmTC_e94cc.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-8gLgVL'
-        Building C object CMakeFiles/cmTC_e94cc.dir/src.c.o
-        /usr/bin/gcc-12 -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_e94cc.dir/src.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-8gLgVL/src.c
-        Linking C executable cmTC_e94cc
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e94cc.dir/link.txt --verbose=1
-        /usr/bin/gcc-12 -rdynamic CMakeFiles/cmTC_e94cc.dir/src.c.o -o cmTC_e94cc 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-8gLgVL'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b9cf7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b9cf7.dir/build.make CMakeFiles/cmTC_b9cf7.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tr7n8u'
+        Building C object CMakeFiles/cmTC_b9cf7.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_b9cf7.dir/src.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tr7n8u/src.c
+        Linking C executable cmTC_b9cf7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b9cf7.dir/link.txt --verbose=1
+        /usr/bin/cc -rdynamic CMakeFiles/cmTC_b9cf7.dir/src.c.o -o cmTC_b9cf7 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Tr7n8u'
         
       exitCode: 0
   -
@@ -805,26 +793,26 @@ events:
     checks:
       - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-c8WVBX"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-c8WVBX"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Y7vgxN"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Y7vgxN"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
-      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/CMake/modules"
+      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/CMake/modules"
     buildResult:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-c8WVBX'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Y7vgxN'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fbe8b/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_fbe8b.dir/build.make CMakeFiles/cmTC_fbe8b.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-c8WVBX'
-        Building C object CMakeFiles/cmTC_fbe8b.dir/CheckFunctionExists.c.o
-        /usr/bin/gcc-12   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_fbe8b.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-c8WVBX/CheckFunctionExists.c
-        Linking C executable cmTC_fbe8b
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fbe8b.dir/link.txt --verbose=1
-        /usr/bin/gcc-12  -DCHECK_FUNCTION_EXISTS=XOpenDisplay -rdynamic CMakeFiles/cmTC_fbe8b.dir/CheckFunctionExists.c.o -o cmTC_fbe8b  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-c8WVBX'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d4f55/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d4f55.dir/build.make CMakeFiles/cmTC_d4f55.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Y7vgxN'
+        Building C object CMakeFiles/cmTC_d4f55.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_d4f55.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Y7vgxN/CheckFunctionExists.c
+        Linking C executable cmTC_d4f55
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d4f55.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay -rdynamic CMakeFiles/cmTC_d4f55.dir/CheckFunctionExists.c.o -o cmTC_d4f55  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Y7vgxN'
         
       exitCode: 0
   -
@@ -836,26 +824,26 @@ events:
     checks:
       - "Looking for gethostbyname"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lXrexg"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lXrexg"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ossk2h"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ossk2h"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
-      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/CMake/modules"
+      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lXrexg'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ossk2h'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d5517/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_d5517.dir/build.make CMakeFiles/cmTC_d5517.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lXrexg'
-        Building C object CMakeFiles/cmTC_d5517.dir/CheckFunctionExists.c.o
-        /usr/bin/gcc-12   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_d5517.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lXrexg/CheckFunctionExists.c
-        Linking C executable cmTC_d5517
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d5517.dir/link.txt --verbose=1
-        /usr/bin/gcc-12  -DCHECK_FUNCTION_EXISTS=gethostbyname -rdynamic CMakeFiles/cmTC_d5517.dir/CheckFunctionExists.c.o -o cmTC_d5517 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-lXrexg'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_aea57/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_aea57.dir/build.make CMakeFiles/cmTC_aea57.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ossk2h'
+        Building C object CMakeFiles/cmTC_aea57.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_aea57.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ossk2h/CheckFunctionExists.c
+        Linking C executable cmTC_aea57
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_aea57.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname -rdynamic CMakeFiles/cmTC_aea57.dir/CheckFunctionExists.c.o -o cmTC_aea57 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-ossk2h'
         
       exitCode: 0
   -
@@ -867,26 +855,26 @@ events:
     checks:
       - "Looking for connect"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-9g3JDC"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-9g3JDC"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-QBsmvz"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-QBsmvz"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
-      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/CMake/modules"
+      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-9g3JDC'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-QBsmvz'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6ed59/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_6ed59.dir/build.make CMakeFiles/cmTC_6ed59.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-9g3JDC'
-        Building C object CMakeFiles/cmTC_6ed59.dir/CheckFunctionExists.c.o
-        /usr/bin/gcc-12   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_6ed59.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-9g3JDC/CheckFunctionExists.c
-        Linking C executable cmTC_6ed59
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6ed59.dir/link.txt --verbose=1
-        /usr/bin/gcc-12  -DCHECK_FUNCTION_EXISTS=connect -rdynamic CMakeFiles/cmTC_6ed59.dir/CheckFunctionExists.c.o -o cmTC_6ed59 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-9g3JDC'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7a909/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7a909.dir/build.make CMakeFiles/cmTC_7a909.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-QBsmvz'
+        Building C object CMakeFiles/cmTC_7a909.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_7a909.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-QBsmvz/CheckFunctionExists.c
+        Linking C executable cmTC_7a909
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7a909.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect -rdynamic CMakeFiles/cmTC_7a909.dir/CheckFunctionExists.c.o -o cmTC_7a909 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-QBsmvz'
         
       exitCode: 0
   -
@@ -898,26 +886,26 @@ events:
     checks:
       - "Looking for remove"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-m2IErv"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-m2IErv"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-3oqMj6"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-3oqMj6"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
-      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/CMake/modules"
+      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-m2IErv'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-3oqMj6'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4482c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_4482c.dir/build.make CMakeFiles/cmTC_4482c.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-m2IErv'
-        Building C object CMakeFiles/cmTC_4482c.dir/CheckFunctionExists.c.o
-        /usr/bin/gcc-12   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_4482c.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-m2IErv/CheckFunctionExists.c
-        Linking C executable cmTC_4482c
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4482c.dir/link.txt --verbose=1
-        /usr/bin/gcc-12  -DCHECK_FUNCTION_EXISTS=remove -rdynamic CMakeFiles/cmTC_4482c.dir/CheckFunctionExists.c.o -o cmTC_4482c 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-m2IErv'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b3c4a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b3c4a.dir/build.make CMakeFiles/cmTC_b3c4a.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-3oqMj6'
+        Building C object CMakeFiles/cmTC_b3c4a.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_b3c4a.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-3oqMj6/CheckFunctionExists.c
+        Linking C executable cmTC_b3c4a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b3c4a.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove -rdynamic CMakeFiles/cmTC_b3c4a.dir/CheckFunctionExists.c.o -o cmTC_b3c4a 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-3oqMj6'
         
       exitCode: 0
   -
@@ -929,26 +917,26 @@ events:
     checks:
       - "Looking for shmat"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Qnzzj7"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Qnzzj7"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-IUOAdc"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-IUOAdc"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
-      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/CMake/modules"
+      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Qnzzj7'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-IUOAdc'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_df126/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_df126.dir/build.make CMakeFiles/cmTC_df126.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Qnzzj7'
-        Building C object CMakeFiles/cmTC_df126.dir/CheckFunctionExists.c.o
-        /usr/bin/gcc-12   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_df126.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Qnzzj7/CheckFunctionExists.c
-        Linking C executable cmTC_df126
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_df126.dir/link.txt --verbose=1
-        /usr/bin/gcc-12  -DCHECK_FUNCTION_EXISTS=shmat -rdynamic CMakeFiles/cmTC_df126.dir/CheckFunctionExists.c.o -o cmTC_df126 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-Qnzzj7'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ffa2a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ffa2a.dir/build.make CMakeFiles/cmTC_ffa2a.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-IUOAdc'
+        Building C object CMakeFiles/cmTC_ffa2a.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_ffa2a.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-IUOAdc/CheckFunctionExists.c
+        Linking C executable cmTC_ffa2a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ffa2a.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat -rdynamic CMakeFiles/cmTC_ffa2a.dir/CheckFunctionExists.c.o -o cmTC_ffa2a 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-IUOAdc'
         
       exitCode: 0
   -
@@ -960,26 +948,26 @@ events:
     checks:
       - "Looking for IceConnectionNumber in ICE"
     directories:
-      source: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-U6LWko"
-      binary: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-U6LWko"
+      source: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-300Dc7"
+      binary: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-300Dc7"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
-      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/CMake/modules"
+      CMAKE_MODULE_PATH: "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/CMake/modules"
     buildResult:
       variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
       cached: true
       stdout: |
-        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-U6LWko'
+        Change Dir: '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-300Dc7'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_23f8b/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_23f8b.dir/build.make CMakeFiles/cmTC_23f8b.dir/build
-        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-U6LWko'
-        Building C object CMakeFiles/cmTC_23f8b.dir/CheckFunctionExists.c.o
-        /usr/bin/gcc-12   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -o CMakeFiles/cmTC_23f8b.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-U6LWko/CheckFunctionExists.c
-        Linking C executable cmTC_23f8b
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_23f8b.dir/link.txt --verbose=1
-        /usr/bin/gcc-12  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -rdynamic CMakeFiles/cmTC_23f8b.dir/CheckFunctionExists.c.o -o cmTC_23f8b  -lICE 
-        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-U6LWko'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a4b01/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a4b01.dir/build.make CMakeFiles/cmTC_a4b01.dir/build
+        gmake[1]: Entering directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-300Dc7'
+        Building C object CMakeFiles/cmTC_a4b01.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -o CMakeFiles/cmTC_a4b01.dir/CheckFunctionExists.c.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-300Dc7/CheckFunctionExists.c
+        Linking C executable cmTC_a4b01
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a4b01.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -rdynamic CMakeFiles/cmTC_a4b01.dir/CheckFunctionExists.c.o -o cmTC_a4b01  -lICE 
+        gmake[1]: Leaving directory '/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/CMakeScratch/TryCompile-300Dc7'
         
       exitCode: 0
 ...

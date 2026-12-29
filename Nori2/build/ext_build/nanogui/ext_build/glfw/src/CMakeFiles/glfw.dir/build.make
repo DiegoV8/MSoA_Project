@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Include any dependencies generated for this target.
 include ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/depend.make
@@ -74,21 +74,21 @@ glfw_OBJECTS =
 
 # External object files for target glfw
 glfw_EXTERNAL_OBJECTS = \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/context.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/init.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/input.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/monitor.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/vulkan.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/window.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_init.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_monitor.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_window.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/xkb_unicode.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/linux_joystick.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_time.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_tls.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/glx_context.c.o" \
-"/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o"
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/context.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/init.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/input.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/monitor.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/vulkan.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/window.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_init.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_monitor.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/x11_window.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/xkb_unicode.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/linux_joystick.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_time.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/posix_tls.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/glx_context.c.o" \
+"/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o"
 
 ext_build/nanogui/ext_build/glfw/src/libglfw3.a: ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/context.c.o
 ext_build/nanogui/ext_build/glfw/src/libglfw3.a: ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/init.c.o
@@ -107,19 +107,19 @@ ext_build/nanogui/ext_build/glfw/src/libglfw3.a: ext_build/nanogui/ext_build/glf
 ext_build/nanogui/ext_build/glfw/src/libglfw3.a: ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o
 ext_build/nanogui/ext_build/glfw/src/libglfw3.a: ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/build.make
 ext_build/nanogui/ext_build/glfw/src/libglfw3.a: ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Linking C static library libglfw3.a"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src && $(CMAKE_COMMAND) -P CMakeFiles/glfw.dir/cmake_clean_target.cmake
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/glfw.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Linking C static library libglfw3.a"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src && $(CMAKE_COMMAND) -P CMakeFiles/glfw.dir/cmake_clean_target.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/glfw.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/build: ext_build/nanogui/ext_build/glfw/src/libglfw3.a
 .PHONY : ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/build
 
 ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/clean:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src && $(CMAKE_COMMAND) -P CMakeFiles/glfw.dir/cmake_clean.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src && $(CMAKE_COMMAND) -P CMakeFiles/glfw.dir/cmake_clean.cmake
 .PHONY : ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/clean
 
 ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/src /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/src /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : ext_build/nanogui/ext_build/glfw/src/CMakeFiles/glfw.dir/depend
 

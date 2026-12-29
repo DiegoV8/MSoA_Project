@@ -1,4 +1,4 @@
-# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/nanogui/ext/glfw/src
+# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/nanogui/ext/glfw/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

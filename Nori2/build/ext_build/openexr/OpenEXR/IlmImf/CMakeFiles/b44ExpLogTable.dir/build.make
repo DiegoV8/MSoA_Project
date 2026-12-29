@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Include any dependencies generated for this target.
 include ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/depend.make
@@ -70,18 +70,18 @@ include ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/progress.
 include ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/flags.make
 
 ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o: ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/flags.make
-ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp
+ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp
 ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o: ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o -MF CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o.d -o CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o -MF CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o.d -o CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp
 
 ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.i"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp > CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.i
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp > CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.i
 
 ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.s"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp -o CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.s
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/OpenEXR/IlmImf/b44ExpLogTable.cpp -o CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.s
 
 # Object files for target b44ExpLogTable
 b44ExpLogTable_OBJECTS = \
@@ -96,18 +96,18 @@ ext_build/openexr/OpenEXR/IlmImf/b44ExpLogTable: ext_build/openexr/IlmBase/Half/
 ext_build/openexr/OpenEXR/IlmImf/b44ExpLogTable: ext_build/openexr/IlmBase/IlmThread/libIlmThread.a
 ext_build/openexr/OpenEXR/IlmImf/b44ExpLogTable: ext_build/openexr/IlmBase/Iex/libIex.a
 ext_build/openexr/OpenEXR/IlmImf/b44ExpLogTable: ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable b44ExpLogTable"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/b44ExpLogTable.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable b44ExpLogTable"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/b44ExpLogTable.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/build: ext_build/openexr/OpenEXR/IlmImf/b44ExpLogTable
 .PHONY : ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/build
 
 ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/clean:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && $(CMAKE_COMMAND) -P CMakeFiles/b44ExpLogTable.dir/cmake_clean.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf && $(CMAKE_COMMAND) -P CMakeFiles/b44ExpLogTable.dir/cmake_clean.cmake
 .PHONY : ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/clean
 
 ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/OpenEXR/IlmImf /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/OpenEXR/IlmImf /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/depend
 

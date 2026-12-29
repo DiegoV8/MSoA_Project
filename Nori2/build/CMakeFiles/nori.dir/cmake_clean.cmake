@@ -37,6 +37,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/nori.dir/src/independent.cpp.o.d"
   "CMakeFiles/nori.dir/src/main.cpp.o"
   "CMakeFiles/nori.dir/src/main.cpp.o.d"
+  "CMakeFiles/nori.dir/src/measured.cpp.o"
+  "CMakeFiles/nori.dir/src/measured.cpp.o.d"
   "CMakeFiles/nori.dir/src/mesh.cpp.o"
   "CMakeFiles/nori.dir/src/mesh.cpp.o.d"
   "CMakeFiles/nori.dir/src/microfacet.cpp.o"

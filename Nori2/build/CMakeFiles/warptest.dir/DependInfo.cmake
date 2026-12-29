@@ -8,13 +8,13 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp" "CMakeFiles/warptest.dir/src/common.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/common.cpp.o.d"
-  "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp" "CMakeFiles/warptest.dir/src/microfacet.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/microfacet.cpp.o.d"
-  "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp" "CMakeFiles/warptest.dir/src/object.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/object.cpp.o.d"
-  "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp" "CMakeFiles/warptest.dir/src/proplist.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/proplist.cpp.o.d"
-  "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp" "CMakeFiles/warptest.dir/src/reflectance.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/reflectance.cpp.o.d"
-  "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp" "CMakeFiles/warptest.dir/src/warp.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/warp.cpp.o.d"
-  "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warptest.cpp" "CMakeFiles/warptest.dir/src/warptest.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/warptest.cpp.o.d"
+  "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp" "CMakeFiles/warptest.dir/src/common.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/common.cpp.o.d"
+  "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp" "CMakeFiles/warptest.dir/src/microfacet.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/microfacet.cpp.o.d"
+  "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp" "CMakeFiles/warptest.dir/src/object.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/object.cpp.o.d"
+  "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp" "CMakeFiles/warptest.dir/src/proplist.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/proplist.cpp.o.d"
+  "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp" "CMakeFiles/warptest.dir/src/reflectance.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/reflectance.cpp.o.d"
+  "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp" "CMakeFiles/warptest.dir/src/warp.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/warp.cpp.o.d"
+  "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warptest.cpp" "CMakeFiles/warptest.dir/src/warptest.cpp.o" "gcc" "CMakeFiles/warptest.dir/src/warptest.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

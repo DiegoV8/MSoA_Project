@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Include any dependencies generated for this target.
 include ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/depend.make
@@ -70,18 +70,18 @@ include ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/progress.make
 include ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/flags.make
 
 ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o: ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/flags.make
-ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp
+ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp
 ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o: ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o -MF CMakeFiles/toFloat.dir/toFloat.cpp.o.d -o CMakeFiles/toFloat.dir/toFloat.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o -MF CMakeFiles/toFloat.dir/toFloat.cpp.o.d -o CMakeFiles/toFloat.dir/toFloat.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp
 
 ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/toFloat.dir/toFloat.cpp.i"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp > CMakeFiles/toFloat.dir/toFloat.cpp.i
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp > CMakeFiles/toFloat.dir/toFloat.cpp.i
 
 ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/toFloat.dir/toFloat.cpp.s"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp -o CMakeFiles/toFloat.dir/toFloat.cpp.s
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/toFloat.cpp -o CMakeFiles/toFloat.dir/toFloat.cpp.s
 
 # Object files for target toFloat
 toFloat_OBJECTS = \
@@ -93,18 +93,18 @@ toFloat_EXTERNAL_OBJECTS =
 ext_build/openexr/IlmBase/Half/toFloat: ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o
 ext_build/openexr/IlmBase/Half/toFloat: ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/build.make
 ext_build/openexr/IlmBase/Half/toFloat: ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable toFloat"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/toFloat.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable toFloat"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/toFloat.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/build: ext_build/openexr/IlmBase/Half/toFloat
 .PHONY : ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/build
 
 ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/clean:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half && $(CMAKE_COMMAND) -P CMakeFiles/toFloat.dir/cmake_clean.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half && $(CMAKE_COMMAND) -P CMakeFiles/toFloat.dir/cmake_clean.cmake
 .PHONY : ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/clean
 
 ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/depend
 

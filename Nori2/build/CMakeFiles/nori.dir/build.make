@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/nori.dir/depend.make
@@ -70,536 +70,550 @@ include CMakeFiles/nori.dir/progress.make
 include CMakeFiles/nori.dir/flags.make
 
 CMakeFiles/nori.dir/src/reflectance.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/reflectance.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp
+CMakeFiles/nori.dir/src/reflectance.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp
 CMakeFiles/nori.dir/src/reflectance.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/nori.dir/src/reflectance.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/reflectance.cpp.o -MF CMakeFiles/nori.dir/src/reflectance.cpp.o.d -o CMakeFiles/nori.dir/src/reflectance.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/nori.dir/src/reflectance.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/reflectance.cpp.o -MF CMakeFiles/nori.dir/src/reflectance.cpp.o.d -o CMakeFiles/nori.dir/src/reflectance.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp
 
 CMakeFiles/nori.dir/src/reflectance.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/reflectance.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp > CMakeFiles/nori.dir/src/reflectance.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp > CMakeFiles/nori.dir/src/reflectance.cpp.i
 
 CMakeFiles/nori.dir/src/reflectance.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/reflectance.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/reflectance.cpp -o CMakeFiles/nori.dir/src/reflectance.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/reflectance.cpp -o CMakeFiles/nori.dir/src/reflectance.cpp.s
 
 CMakeFiles/nori.dir/src/accel.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/accel.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/accel.cpp
+CMakeFiles/nori.dir/src/accel.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/accel.cpp
 CMakeFiles/nori.dir/src/accel.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/nori.dir/src/accel.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/accel.cpp.o -MF CMakeFiles/nori.dir/src/accel.cpp.o.d -o CMakeFiles/nori.dir/src/accel.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/accel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/nori.dir/src/accel.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/accel.cpp.o -MF CMakeFiles/nori.dir/src/accel.cpp.o.d -o CMakeFiles/nori.dir/src/accel.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/accel.cpp
 
 CMakeFiles/nori.dir/src/accel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/accel.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/accel.cpp > CMakeFiles/nori.dir/src/accel.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/accel.cpp > CMakeFiles/nori.dir/src/accel.cpp.i
 
 CMakeFiles/nori.dir/src/accel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/accel.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/accel.cpp -o CMakeFiles/nori.dir/src/accel.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/accel.cpp -o CMakeFiles/nori.dir/src/accel.cpp.s
 
 CMakeFiles/nori.dir/src/area.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/area.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/area.cpp
+CMakeFiles/nori.dir/src/area.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/area.cpp
 CMakeFiles/nori.dir/src/area.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/nori.dir/src/area.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/area.cpp.o -MF CMakeFiles/nori.dir/src/area.cpp.o.d -o CMakeFiles/nori.dir/src/area.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/area.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/nori.dir/src/area.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/area.cpp.o -MF CMakeFiles/nori.dir/src/area.cpp.o.d -o CMakeFiles/nori.dir/src/area.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/area.cpp
 
 CMakeFiles/nori.dir/src/area.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/area.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/area.cpp > CMakeFiles/nori.dir/src/area.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/area.cpp > CMakeFiles/nori.dir/src/area.cpp.i
 
 CMakeFiles/nori.dir/src/area.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/area.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/area.cpp -o CMakeFiles/nori.dir/src/area.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/area.cpp -o CMakeFiles/nori.dir/src/area.cpp.s
 
 CMakeFiles/nori.dir/src/bitmap.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/bitmap.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/bitmap.cpp
+CMakeFiles/nori.dir/src/bitmap.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/bitmap.cpp
 CMakeFiles/nori.dir/src/bitmap.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/nori.dir/src/bitmap.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/bitmap.cpp.o -MF CMakeFiles/nori.dir/src/bitmap.cpp.o.d -o CMakeFiles/nori.dir/src/bitmap.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/bitmap.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/nori.dir/src/bitmap.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/bitmap.cpp.o -MF CMakeFiles/nori.dir/src/bitmap.cpp.o.d -o CMakeFiles/nori.dir/src/bitmap.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/bitmap.cpp
 
 CMakeFiles/nori.dir/src/bitmap.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/bitmap.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/bitmap.cpp > CMakeFiles/nori.dir/src/bitmap.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/bitmap.cpp > CMakeFiles/nori.dir/src/bitmap.cpp.i
 
 CMakeFiles/nori.dir/src/bitmap.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/bitmap.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/bitmap.cpp -o CMakeFiles/nori.dir/src/bitmap.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/bitmap.cpp -o CMakeFiles/nori.dir/src/bitmap.cpp.s
 
 CMakeFiles/nori.dir/src/block.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/block.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/block.cpp
+CMakeFiles/nori.dir/src/block.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/block.cpp
 CMakeFiles/nori.dir/src/block.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/nori.dir/src/block.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/block.cpp.o -MF CMakeFiles/nori.dir/src/block.cpp.o.d -o CMakeFiles/nori.dir/src/block.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/block.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/nori.dir/src/block.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/block.cpp.o -MF CMakeFiles/nori.dir/src/block.cpp.o.d -o CMakeFiles/nori.dir/src/block.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/block.cpp
 
 CMakeFiles/nori.dir/src/block.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/block.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/block.cpp > CMakeFiles/nori.dir/src/block.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/block.cpp > CMakeFiles/nori.dir/src/block.cpp.i
 
 CMakeFiles/nori.dir/src/block.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/block.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/block.cpp -o CMakeFiles/nori.dir/src/block.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/block.cpp -o CMakeFiles/nori.dir/src/block.cpp.s
 
 CMakeFiles/nori.dir/src/chi2test.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/chi2test.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/chi2test.cpp
+CMakeFiles/nori.dir/src/chi2test.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/chi2test.cpp
 CMakeFiles/nori.dir/src/chi2test.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/nori.dir/src/chi2test.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/chi2test.cpp.o -MF CMakeFiles/nori.dir/src/chi2test.cpp.o.d -o CMakeFiles/nori.dir/src/chi2test.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/chi2test.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/nori.dir/src/chi2test.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/chi2test.cpp.o -MF CMakeFiles/nori.dir/src/chi2test.cpp.o.d -o CMakeFiles/nori.dir/src/chi2test.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/chi2test.cpp
 
 CMakeFiles/nori.dir/src/chi2test.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/chi2test.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/chi2test.cpp > CMakeFiles/nori.dir/src/chi2test.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/chi2test.cpp > CMakeFiles/nori.dir/src/chi2test.cpp.i
 
 CMakeFiles/nori.dir/src/chi2test.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/chi2test.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/chi2test.cpp -o CMakeFiles/nori.dir/src/chi2test.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/chi2test.cpp -o CMakeFiles/nori.dir/src/chi2test.cpp.s
 
 CMakeFiles/nori.dir/src/common.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/common.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp
+CMakeFiles/nori.dir/src/common.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp
 CMakeFiles/nori.dir/src/common.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/nori.dir/src/common.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/common.cpp.o -MF CMakeFiles/nori.dir/src/common.cpp.o.d -o CMakeFiles/nori.dir/src/common.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/nori.dir/src/common.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/common.cpp.o -MF CMakeFiles/nori.dir/src/common.cpp.o.d -o CMakeFiles/nori.dir/src/common.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp
 
 CMakeFiles/nori.dir/src/common.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/common.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp > CMakeFiles/nori.dir/src/common.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp > CMakeFiles/nori.dir/src/common.cpp.i
 
 CMakeFiles/nori.dir/src/common.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/common.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/common.cpp -o CMakeFiles/nori.dir/src/common.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/common.cpp -o CMakeFiles/nori.dir/src/common.cpp.s
 
 CMakeFiles/nori.dir/src/dielectric.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/dielectric.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/dielectric.cpp
+CMakeFiles/nori.dir/src/dielectric.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/dielectric.cpp
 CMakeFiles/nori.dir/src/dielectric.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/nori.dir/src/dielectric.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/dielectric.cpp.o -MF CMakeFiles/nori.dir/src/dielectric.cpp.o.d -o CMakeFiles/nori.dir/src/dielectric.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/dielectric.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/nori.dir/src/dielectric.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/dielectric.cpp.o -MF CMakeFiles/nori.dir/src/dielectric.cpp.o.d -o CMakeFiles/nori.dir/src/dielectric.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/dielectric.cpp
 
 CMakeFiles/nori.dir/src/dielectric.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/dielectric.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/dielectric.cpp > CMakeFiles/nori.dir/src/dielectric.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/dielectric.cpp > CMakeFiles/nori.dir/src/dielectric.cpp.i
 
 CMakeFiles/nori.dir/src/dielectric.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/dielectric.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/dielectric.cpp -o CMakeFiles/nori.dir/src/dielectric.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/dielectric.cpp -o CMakeFiles/nori.dir/src/dielectric.cpp.s
 
 CMakeFiles/nori.dir/src/diffuse.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/diffuse.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/diffuse.cpp
+CMakeFiles/nori.dir/src/diffuse.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/diffuse.cpp
 CMakeFiles/nori.dir/src/diffuse.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/nori.dir/src/diffuse.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/diffuse.cpp.o -MF CMakeFiles/nori.dir/src/diffuse.cpp.o.d -o CMakeFiles/nori.dir/src/diffuse.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/diffuse.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/nori.dir/src/diffuse.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/diffuse.cpp.o -MF CMakeFiles/nori.dir/src/diffuse.cpp.o.d -o CMakeFiles/nori.dir/src/diffuse.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/diffuse.cpp
 
 CMakeFiles/nori.dir/src/diffuse.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/diffuse.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/diffuse.cpp > CMakeFiles/nori.dir/src/diffuse.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/diffuse.cpp > CMakeFiles/nori.dir/src/diffuse.cpp.i
 
 CMakeFiles/nori.dir/src/diffuse.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/diffuse.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/diffuse.cpp -o CMakeFiles/nori.dir/src/diffuse.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/diffuse.cpp -o CMakeFiles/nori.dir/src/diffuse.cpp.s
 
 CMakeFiles/nori.dir/src/environment.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/environment.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/environment.cpp
+CMakeFiles/nori.dir/src/environment.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/environment.cpp
 CMakeFiles/nori.dir/src/environment.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/nori.dir/src/environment.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/environment.cpp.o -MF CMakeFiles/nori.dir/src/environment.cpp.o.d -o CMakeFiles/nori.dir/src/environment.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/environment.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/nori.dir/src/environment.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/environment.cpp.o -MF CMakeFiles/nori.dir/src/environment.cpp.o.d -o CMakeFiles/nori.dir/src/environment.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/environment.cpp
 
 CMakeFiles/nori.dir/src/environment.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/environment.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/environment.cpp > CMakeFiles/nori.dir/src/environment.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/environment.cpp > CMakeFiles/nori.dir/src/environment.cpp.i
 
 CMakeFiles/nori.dir/src/environment.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/environment.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/environment.cpp -o CMakeFiles/nori.dir/src/environment.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/environment.cpp -o CMakeFiles/nori.dir/src/environment.cpp.s
 
 CMakeFiles/nori.dir/src/gui.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/gui.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/gui.cpp
+CMakeFiles/nori.dir/src/gui.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/gui.cpp
 CMakeFiles/nori.dir/src/gui.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/nori.dir/src/gui.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/gui.cpp.o -MF CMakeFiles/nori.dir/src/gui.cpp.o.d -o CMakeFiles/nori.dir/src/gui.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/gui.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/nori.dir/src/gui.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/gui.cpp.o -MF CMakeFiles/nori.dir/src/gui.cpp.o.d -o CMakeFiles/nori.dir/src/gui.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/gui.cpp
 
 CMakeFiles/nori.dir/src/gui.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/gui.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/gui.cpp > CMakeFiles/nori.dir/src/gui.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/gui.cpp > CMakeFiles/nori.dir/src/gui.cpp.i
 
 CMakeFiles/nori.dir/src/gui.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/gui.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/gui.cpp -o CMakeFiles/nori.dir/src/gui.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/gui.cpp -o CMakeFiles/nori.dir/src/gui.cpp.s
 
 CMakeFiles/nori.dir/src/independent.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/independent.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/independent.cpp
+CMakeFiles/nori.dir/src/independent.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/independent.cpp
 CMakeFiles/nori.dir/src/independent.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/nori.dir/src/independent.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/independent.cpp.o -MF CMakeFiles/nori.dir/src/independent.cpp.o.d -o CMakeFiles/nori.dir/src/independent.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/independent.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/nori.dir/src/independent.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/independent.cpp.o -MF CMakeFiles/nori.dir/src/independent.cpp.o.d -o CMakeFiles/nori.dir/src/independent.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/independent.cpp
 
 CMakeFiles/nori.dir/src/independent.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/independent.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/independent.cpp > CMakeFiles/nori.dir/src/independent.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/independent.cpp > CMakeFiles/nori.dir/src/independent.cpp.i
 
 CMakeFiles/nori.dir/src/independent.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/independent.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/independent.cpp -o CMakeFiles/nori.dir/src/independent.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/independent.cpp -o CMakeFiles/nori.dir/src/independent.cpp.s
 
 CMakeFiles/nori.dir/src/main.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/main.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/main.cpp
+CMakeFiles/nori.dir/src/main.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/main.cpp
 CMakeFiles/nori.dir/src/main.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/nori.dir/src/main.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/main.cpp.o -MF CMakeFiles/nori.dir/src/main.cpp.o.d -o CMakeFiles/nori.dir/src/main.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/nori.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/main.cpp.o -MF CMakeFiles/nori.dir/src/main.cpp.o.d -o CMakeFiles/nori.dir/src/main.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/main.cpp
 
 CMakeFiles/nori.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/main.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/main.cpp > CMakeFiles/nori.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/main.cpp > CMakeFiles/nori.dir/src/main.cpp.i
 
 CMakeFiles/nori.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/main.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/main.cpp -o CMakeFiles/nori.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/main.cpp -o CMakeFiles/nori.dir/src/main.cpp.s
 
 CMakeFiles/nori.dir/src/mesh.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/mesh.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mesh.cpp
+CMakeFiles/nori.dir/src/mesh.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mesh.cpp
 CMakeFiles/nori.dir/src/mesh.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/nori.dir/src/mesh.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/mesh.cpp.o -MF CMakeFiles/nori.dir/src/mesh.cpp.o.d -o CMakeFiles/nori.dir/src/mesh.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mesh.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/nori.dir/src/mesh.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/mesh.cpp.o -MF CMakeFiles/nori.dir/src/mesh.cpp.o.d -o CMakeFiles/nori.dir/src/mesh.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mesh.cpp
 
 CMakeFiles/nori.dir/src/mesh.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/mesh.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mesh.cpp > CMakeFiles/nori.dir/src/mesh.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mesh.cpp > CMakeFiles/nori.dir/src/mesh.cpp.i
 
 CMakeFiles/nori.dir/src/mesh.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/mesh.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mesh.cpp -o CMakeFiles/nori.dir/src/mesh.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mesh.cpp -o CMakeFiles/nori.dir/src/mesh.cpp.s
 
 CMakeFiles/nori.dir/src/microfacet.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/microfacet.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp
+CMakeFiles/nori.dir/src/microfacet.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp
 CMakeFiles/nori.dir/src/microfacet.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/nori.dir/src/microfacet.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/microfacet.cpp.o -MF CMakeFiles/nori.dir/src/microfacet.cpp.o.d -o CMakeFiles/nori.dir/src/microfacet.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/nori.dir/src/microfacet.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/microfacet.cpp.o -MF CMakeFiles/nori.dir/src/microfacet.cpp.o.d -o CMakeFiles/nori.dir/src/microfacet.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp
 
 CMakeFiles/nori.dir/src/microfacet.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/microfacet.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp > CMakeFiles/nori.dir/src/microfacet.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp > CMakeFiles/nori.dir/src/microfacet.cpp.i
 
 CMakeFiles/nori.dir/src/microfacet.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/microfacet.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/microfacet.cpp -o CMakeFiles/nori.dir/src/microfacet.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/microfacet.cpp -o CMakeFiles/nori.dir/src/microfacet.cpp.s
 
 CMakeFiles/nori.dir/src/mirror.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/mirror.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mirror.cpp
+CMakeFiles/nori.dir/src/mirror.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mirror.cpp
 CMakeFiles/nori.dir/src/mirror.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/nori.dir/src/mirror.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/mirror.cpp.o -MF CMakeFiles/nori.dir/src/mirror.cpp.o.d -o CMakeFiles/nori.dir/src/mirror.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mirror.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/nori.dir/src/mirror.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/mirror.cpp.o -MF CMakeFiles/nori.dir/src/mirror.cpp.o.d -o CMakeFiles/nori.dir/src/mirror.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mirror.cpp
 
 CMakeFiles/nori.dir/src/mirror.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/mirror.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mirror.cpp > CMakeFiles/nori.dir/src/mirror.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mirror.cpp > CMakeFiles/nori.dir/src/mirror.cpp.i
 
 CMakeFiles/nori.dir/src/mirror.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/mirror.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/mirror.cpp -o CMakeFiles/nori.dir/src/mirror.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/mirror.cpp -o CMakeFiles/nori.dir/src/mirror.cpp.s
 
 CMakeFiles/nori.dir/src/obj.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/obj.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/obj.cpp
+CMakeFiles/nori.dir/src/obj.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/obj.cpp
 CMakeFiles/nori.dir/src/obj.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/nori.dir/src/obj.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/obj.cpp.o -MF CMakeFiles/nori.dir/src/obj.cpp.o.d -o CMakeFiles/nori.dir/src/obj.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/obj.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/nori.dir/src/obj.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/obj.cpp.o -MF CMakeFiles/nori.dir/src/obj.cpp.o.d -o CMakeFiles/nori.dir/src/obj.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/obj.cpp
 
 CMakeFiles/nori.dir/src/obj.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/obj.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/obj.cpp > CMakeFiles/nori.dir/src/obj.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/obj.cpp > CMakeFiles/nori.dir/src/obj.cpp.i
 
 CMakeFiles/nori.dir/src/obj.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/obj.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/obj.cpp -o CMakeFiles/nori.dir/src/obj.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/obj.cpp -o CMakeFiles/nori.dir/src/obj.cpp.s
 
 CMakeFiles/nori.dir/src/object.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/object.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp
+CMakeFiles/nori.dir/src/object.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp
 CMakeFiles/nori.dir/src/object.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/nori.dir/src/object.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/object.cpp.o -MF CMakeFiles/nori.dir/src/object.cpp.o.d -o CMakeFiles/nori.dir/src/object.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/nori.dir/src/object.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/object.cpp.o -MF CMakeFiles/nori.dir/src/object.cpp.o.d -o CMakeFiles/nori.dir/src/object.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp
 
 CMakeFiles/nori.dir/src/object.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/object.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp > CMakeFiles/nori.dir/src/object.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp > CMakeFiles/nori.dir/src/object.cpp.i
 
 CMakeFiles/nori.dir/src/object.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/object.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/object.cpp -o CMakeFiles/nori.dir/src/object.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/object.cpp -o CMakeFiles/nori.dir/src/object.cpp.s
 
 CMakeFiles/nori.dir/src/parser.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/parser.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/parser.cpp
+CMakeFiles/nori.dir/src/parser.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/parser.cpp
 CMakeFiles/nori.dir/src/parser.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/nori.dir/src/parser.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/parser.cpp.o -MF CMakeFiles/nori.dir/src/parser.cpp.o.d -o CMakeFiles/nori.dir/src/parser.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/parser.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/nori.dir/src/parser.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/parser.cpp.o -MF CMakeFiles/nori.dir/src/parser.cpp.o.d -o CMakeFiles/nori.dir/src/parser.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/parser.cpp
 
 CMakeFiles/nori.dir/src/parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/parser.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/parser.cpp > CMakeFiles/nori.dir/src/parser.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/parser.cpp > CMakeFiles/nori.dir/src/parser.cpp.i
 
 CMakeFiles/nori.dir/src/parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/parser.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/parser.cpp -o CMakeFiles/nori.dir/src/parser.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/parser.cpp -o CMakeFiles/nori.dir/src/parser.cpp.s
 
 CMakeFiles/nori.dir/src/path.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/path.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path.cpp
+CMakeFiles/nori.dir/src/path.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path.cpp
 CMakeFiles/nori.dir/src/path.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/nori.dir/src/path.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/path.cpp.o -MF CMakeFiles/nori.dir/src/path.cpp.o.d -o CMakeFiles/nori.dir/src/path.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/nori.dir/src/path.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/path.cpp.o -MF CMakeFiles/nori.dir/src/path.cpp.o.d -o CMakeFiles/nori.dir/src/path.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path.cpp
 
 CMakeFiles/nori.dir/src/path.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/path.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path.cpp > CMakeFiles/nori.dir/src/path.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path.cpp > CMakeFiles/nori.dir/src/path.cpp.i
 
 CMakeFiles/nori.dir/src/path.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/path.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path.cpp -o CMakeFiles/nori.dir/src/path.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path.cpp -o CMakeFiles/nori.dir/src/path.cpp.s
 
 CMakeFiles/nori.dir/src/path_mis.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/path_mis.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_mis.cpp
+CMakeFiles/nori.dir/src/path_mis.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_mis.cpp
 CMakeFiles/nori.dir/src/path_mis.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/nori.dir/src/path_mis.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/path_mis.cpp.o -MF CMakeFiles/nori.dir/src/path_mis.cpp.o.d -o CMakeFiles/nori.dir/src/path_mis.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_mis.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/nori.dir/src/path_mis.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/path_mis.cpp.o -MF CMakeFiles/nori.dir/src/path_mis.cpp.o.d -o CMakeFiles/nori.dir/src/path_mis.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_mis.cpp
 
 CMakeFiles/nori.dir/src/path_mis.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/path_mis.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_mis.cpp > CMakeFiles/nori.dir/src/path_mis.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_mis.cpp > CMakeFiles/nori.dir/src/path_mis.cpp.i
 
 CMakeFiles/nori.dir/src/path_mis.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/path_mis.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_mis.cpp -o CMakeFiles/nori.dir/src/path_mis.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_mis.cpp -o CMakeFiles/nori.dir/src/path_mis.cpp.s
 
 CMakeFiles/nori.dir/src/path_nee.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/path_nee.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_nee.cpp
+CMakeFiles/nori.dir/src/path_nee.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_nee.cpp
 CMakeFiles/nori.dir/src/path_nee.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/nori.dir/src/path_nee.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/path_nee.cpp.o -MF CMakeFiles/nori.dir/src/path_nee.cpp.o.d -o CMakeFiles/nori.dir/src/path_nee.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_nee.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/nori.dir/src/path_nee.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/path_nee.cpp.o -MF CMakeFiles/nori.dir/src/path_nee.cpp.o.d -o CMakeFiles/nori.dir/src/path_nee.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_nee.cpp
 
 CMakeFiles/nori.dir/src/path_nee.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/path_nee.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_nee.cpp > CMakeFiles/nori.dir/src/path_nee.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_nee.cpp > CMakeFiles/nori.dir/src/path_nee.cpp.i
 
 CMakeFiles/nori.dir/src/path_nee.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/path_nee.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/path_nee.cpp -o CMakeFiles/nori.dir/src/path_nee.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/path_nee.cpp -o CMakeFiles/nori.dir/src/path_nee.cpp.s
 
 CMakeFiles/nori.dir/src/perspective.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/perspective.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/perspective.cpp
+CMakeFiles/nori.dir/src/perspective.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/perspective.cpp
 CMakeFiles/nori.dir/src/perspective.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/nori.dir/src/perspective.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/perspective.cpp.o -MF CMakeFiles/nori.dir/src/perspective.cpp.o.d -o CMakeFiles/nori.dir/src/perspective.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/perspective.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/nori.dir/src/perspective.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/perspective.cpp.o -MF CMakeFiles/nori.dir/src/perspective.cpp.o.d -o CMakeFiles/nori.dir/src/perspective.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/perspective.cpp
 
 CMakeFiles/nori.dir/src/perspective.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/perspective.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/perspective.cpp > CMakeFiles/nori.dir/src/perspective.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/perspective.cpp > CMakeFiles/nori.dir/src/perspective.cpp.i
 
 CMakeFiles/nori.dir/src/perspective.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/perspective.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/perspective.cpp -o CMakeFiles/nori.dir/src/perspective.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/perspective.cpp -o CMakeFiles/nori.dir/src/perspective.cpp.s
 
 CMakeFiles/nori.dir/src/proplist.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/proplist.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp
+CMakeFiles/nori.dir/src/proplist.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp
 CMakeFiles/nori.dir/src/proplist.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/nori.dir/src/proplist.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/proplist.cpp.o -MF CMakeFiles/nori.dir/src/proplist.cpp.o.d -o CMakeFiles/nori.dir/src/proplist.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/nori.dir/src/proplist.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/proplist.cpp.o -MF CMakeFiles/nori.dir/src/proplist.cpp.o.d -o CMakeFiles/nori.dir/src/proplist.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp
 
 CMakeFiles/nori.dir/src/proplist.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/proplist.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp > CMakeFiles/nori.dir/src/proplist.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp > CMakeFiles/nori.dir/src/proplist.cpp.i
 
 CMakeFiles/nori.dir/src/proplist.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/proplist.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/proplist.cpp -o CMakeFiles/nori.dir/src/proplist.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/proplist.cpp -o CMakeFiles/nori.dir/src/proplist.cpp.s
 
 CMakeFiles/nori.dir/src/rfilter.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/rfilter.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/rfilter.cpp
+CMakeFiles/nori.dir/src/rfilter.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/rfilter.cpp
 CMakeFiles/nori.dir/src/rfilter.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/nori.dir/src/rfilter.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/rfilter.cpp.o -MF CMakeFiles/nori.dir/src/rfilter.cpp.o.d -o CMakeFiles/nori.dir/src/rfilter.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/rfilter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/nori.dir/src/rfilter.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/rfilter.cpp.o -MF CMakeFiles/nori.dir/src/rfilter.cpp.o.d -o CMakeFiles/nori.dir/src/rfilter.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/rfilter.cpp
 
 CMakeFiles/nori.dir/src/rfilter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/rfilter.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/rfilter.cpp > CMakeFiles/nori.dir/src/rfilter.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/rfilter.cpp > CMakeFiles/nori.dir/src/rfilter.cpp.i
 
 CMakeFiles/nori.dir/src/rfilter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/rfilter.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/rfilter.cpp -o CMakeFiles/nori.dir/src/rfilter.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/rfilter.cpp -o CMakeFiles/nori.dir/src/rfilter.cpp.s
 
 CMakeFiles/nori.dir/src/scene.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/scene.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/scene.cpp
+CMakeFiles/nori.dir/src/scene.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/scene.cpp
 CMakeFiles/nori.dir/src/scene.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/nori.dir/src/scene.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/scene.cpp.o -MF CMakeFiles/nori.dir/src/scene.cpp.o.d -o CMakeFiles/nori.dir/src/scene.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/scene.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/nori.dir/src/scene.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/scene.cpp.o -MF CMakeFiles/nori.dir/src/scene.cpp.o.d -o CMakeFiles/nori.dir/src/scene.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/scene.cpp
 
 CMakeFiles/nori.dir/src/scene.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/scene.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/scene.cpp > CMakeFiles/nori.dir/src/scene.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/scene.cpp > CMakeFiles/nori.dir/src/scene.cpp.i
 
 CMakeFiles/nori.dir/src/scene.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/scene.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/scene.cpp -o CMakeFiles/nori.dir/src/scene.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/scene.cpp -o CMakeFiles/nori.dir/src/scene.cpp.s
 
 CMakeFiles/nori.dir/src/texture.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/texture.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/texture.cpp
+CMakeFiles/nori.dir/src/texture.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/texture.cpp
 CMakeFiles/nori.dir/src/texture.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/nori.dir/src/texture.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/texture.cpp.o -MF CMakeFiles/nori.dir/src/texture.cpp.o.d -o CMakeFiles/nori.dir/src/texture.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/texture.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/nori.dir/src/texture.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/texture.cpp.o -MF CMakeFiles/nori.dir/src/texture.cpp.o.d -o CMakeFiles/nori.dir/src/texture.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/texture.cpp
 
 CMakeFiles/nori.dir/src/texture.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/texture.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/texture.cpp > CMakeFiles/nori.dir/src/texture.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/texture.cpp > CMakeFiles/nori.dir/src/texture.cpp.i
 
 CMakeFiles/nori.dir/src/texture.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/texture.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/texture.cpp -o CMakeFiles/nori.dir/src/texture.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/texture.cpp -o CMakeFiles/nori.dir/src/texture.cpp.s
 
 CMakeFiles/nori.dir/src/ttest.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/ttest.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/ttest.cpp
+CMakeFiles/nori.dir/src/ttest.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/ttest.cpp
 CMakeFiles/nori.dir/src/ttest.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/nori.dir/src/ttest.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/ttest.cpp.o -MF CMakeFiles/nori.dir/src/ttest.cpp.o.d -o CMakeFiles/nori.dir/src/ttest.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/ttest.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/nori.dir/src/ttest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/ttest.cpp.o -MF CMakeFiles/nori.dir/src/ttest.cpp.o.d -o CMakeFiles/nori.dir/src/ttest.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/ttest.cpp
 
 CMakeFiles/nori.dir/src/ttest.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/ttest.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/ttest.cpp > CMakeFiles/nori.dir/src/ttest.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/ttest.cpp > CMakeFiles/nori.dir/src/ttest.cpp.i
 
 CMakeFiles/nori.dir/src/ttest.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/ttest.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/ttest.cpp -o CMakeFiles/nori.dir/src/ttest.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/ttest.cpp -o CMakeFiles/nori.dir/src/ttest.cpp.s
 
 CMakeFiles/nori.dir/src/warp.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/warp.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp
+CMakeFiles/nori.dir/src/warp.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp
 CMakeFiles/nori.dir/src/warp.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/nori.dir/src/warp.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/warp.cpp.o -MF CMakeFiles/nori.dir/src/warp.cpp.o.d -o CMakeFiles/nori.dir/src/warp.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/nori.dir/src/warp.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/warp.cpp.o -MF CMakeFiles/nori.dir/src/warp.cpp.o.d -o CMakeFiles/nori.dir/src/warp.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp
 
 CMakeFiles/nori.dir/src/warp.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/warp.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp > CMakeFiles/nori.dir/src/warp.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp > CMakeFiles/nori.dir/src/warp.cpp.i
 
 CMakeFiles/nori.dir/src/warp.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/warp.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/warp.cpp -o CMakeFiles/nori.dir/src/warp.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/warp.cpp -o CMakeFiles/nori.dir/src/warp.cpp.s
 
 CMakeFiles/nori.dir/src/pointlight.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/pointlight.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/pointlight.cpp
+CMakeFiles/nori.dir/src/pointlight.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/pointlight.cpp
 CMakeFiles/nori.dir/src/pointlight.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/nori.dir/src/pointlight.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/pointlight.cpp.o -MF CMakeFiles/nori.dir/src/pointlight.cpp.o.d -o CMakeFiles/nori.dir/src/pointlight.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/pointlight.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/nori.dir/src/pointlight.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/pointlight.cpp.o -MF CMakeFiles/nori.dir/src/pointlight.cpp.o.d -o CMakeFiles/nori.dir/src/pointlight.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/pointlight.cpp
 
 CMakeFiles/nori.dir/src/pointlight.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/pointlight.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/pointlight.cpp > CMakeFiles/nori.dir/src/pointlight.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/pointlight.cpp > CMakeFiles/nori.dir/src/pointlight.cpp.i
 
 CMakeFiles/nori.dir/src/pointlight.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/pointlight.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/pointlight.cpp -o CMakeFiles/nori.dir/src/pointlight.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/pointlight.cpp -o CMakeFiles/nori.dir/src/pointlight.cpp.s
 
 CMakeFiles/nori.dir/src/direct_whitted.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/direct_whitted.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_whitted.cpp
+CMakeFiles/nori.dir/src/direct_whitted.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_whitted.cpp
 CMakeFiles/nori.dir/src/direct_whitted.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/nori.dir/src/direct_whitted.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_whitted.cpp.o -MF CMakeFiles/nori.dir/src/direct_whitted.cpp.o.d -o CMakeFiles/nori.dir/src/direct_whitted.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_whitted.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/nori.dir/src/direct_whitted.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_whitted.cpp.o -MF CMakeFiles/nori.dir/src/direct_whitted.cpp.o.d -o CMakeFiles/nori.dir/src/direct_whitted.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_whitted.cpp
 
 CMakeFiles/nori.dir/src/direct_whitted.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/direct_whitted.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_whitted.cpp > CMakeFiles/nori.dir/src/direct_whitted.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_whitted.cpp > CMakeFiles/nori.dir/src/direct_whitted.cpp.i
 
 CMakeFiles/nori.dir/src/direct_whitted.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/direct_whitted.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_whitted.cpp -o CMakeFiles/nori.dir/src/direct_whitted.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_whitted.cpp -o CMakeFiles/nori.dir/src/direct_whitted.cpp.s
 
 CMakeFiles/nori.dir/src/direct_ems.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/direct_ems.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_ems.cpp
+CMakeFiles/nori.dir/src/direct_ems.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_ems.cpp
 CMakeFiles/nori.dir/src/direct_ems.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/nori.dir/src/direct_ems.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_ems.cpp.o -MF CMakeFiles/nori.dir/src/direct_ems.cpp.o.d -o CMakeFiles/nori.dir/src/direct_ems.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_ems.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/nori.dir/src/direct_ems.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_ems.cpp.o -MF CMakeFiles/nori.dir/src/direct_ems.cpp.o.d -o CMakeFiles/nori.dir/src/direct_ems.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_ems.cpp
 
 CMakeFiles/nori.dir/src/direct_ems.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/direct_ems.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_ems.cpp > CMakeFiles/nori.dir/src/direct_ems.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_ems.cpp > CMakeFiles/nori.dir/src/direct_ems.cpp.i
 
 CMakeFiles/nori.dir/src/direct_ems.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/direct_ems.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_ems.cpp -o CMakeFiles/nori.dir/src/direct_ems.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_ems.cpp -o CMakeFiles/nori.dir/src/direct_ems.cpp.s
 
 CMakeFiles/nori.dir/src/direct_mats.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/direct_mats.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mats.cpp
+CMakeFiles/nori.dir/src/direct_mats.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mats.cpp
 CMakeFiles/nori.dir/src/direct_mats.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/nori.dir/src/direct_mats.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_mats.cpp.o -MF CMakeFiles/nori.dir/src/direct_mats.cpp.o.d -o CMakeFiles/nori.dir/src/direct_mats.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mats.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/nori.dir/src/direct_mats.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_mats.cpp.o -MF CMakeFiles/nori.dir/src/direct_mats.cpp.o.d -o CMakeFiles/nori.dir/src/direct_mats.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mats.cpp
 
 CMakeFiles/nori.dir/src/direct_mats.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/direct_mats.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mats.cpp > CMakeFiles/nori.dir/src/direct_mats.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mats.cpp > CMakeFiles/nori.dir/src/direct_mats.cpp.i
 
 CMakeFiles/nori.dir/src/direct_mats.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/direct_mats.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mats.cpp -o CMakeFiles/nori.dir/src/direct_mats.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mats.cpp -o CMakeFiles/nori.dir/src/direct_mats.cpp.s
 
 CMakeFiles/nori.dir/src/direct_mis.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/direct_mis.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mis.cpp
+CMakeFiles/nori.dir/src/direct_mis.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mis.cpp
 CMakeFiles/nori.dir/src/direct_mis.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/nori.dir/src/direct_mis.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_mis.cpp.o -MF CMakeFiles/nori.dir/src/direct_mis.cpp.o.d -o CMakeFiles/nori.dir/src/direct_mis.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mis.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/nori.dir/src/direct_mis.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/direct_mis.cpp.o -MF CMakeFiles/nori.dir/src/direct_mis.cpp.o.d -o CMakeFiles/nori.dir/src/direct_mis.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mis.cpp
 
 CMakeFiles/nori.dir/src/direct_mis.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/direct_mis.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mis.cpp > CMakeFiles/nori.dir/src/direct_mis.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mis.cpp > CMakeFiles/nori.dir/src/direct_mis.cpp.i
 
 CMakeFiles/nori.dir/src/direct_mis.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/direct_mis.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/direct_mis.cpp -o CMakeFiles/nori.dir/src/direct_mis.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/direct_mis.cpp -o CMakeFiles/nori.dir/src/direct_mis.cpp.s
 
 CMakeFiles/nori.dir/src/0_ndotl.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/0_ndotl.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_ndotl.cpp
+CMakeFiles/nori.dir/src/0_ndotl.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_ndotl.cpp
 CMakeFiles/nori.dir/src/0_ndotl.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/nori.dir/src/0_ndotl.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/0_ndotl.cpp.o -MF CMakeFiles/nori.dir/src/0_ndotl.cpp.o.d -o CMakeFiles/nori.dir/src/0_ndotl.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_ndotl.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/nori.dir/src/0_ndotl.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/0_ndotl.cpp.o -MF CMakeFiles/nori.dir/src/0_ndotl.cpp.o.d -o CMakeFiles/nori.dir/src/0_ndotl.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_ndotl.cpp
 
 CMakeFiles/nori.dir/src/0_ndotl.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/0_ndotl.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_ndotl.cpp > CMakeFiles/nori.dir/src/0_ndotl.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_ndotl.cpp > CMakeFiles/nori.dir/src/0_ndotl.cpp.i
 
 CMakeFiles/nori.dir/src/0_ndotl.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/0_ndotl.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_ndotl.cpp -o CMakeFiles/nori.dir/src/0_ndotl.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_ndotl.cpp -o CMakeFiles/nori.dir/src/0_ndotl.cpp.s
 
 CMakeFiles/nori.dir/src/0_toon.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/0_toon.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_toon.cpp
+CMakeFiles/nori.dir/src/0_toon.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_toon.cpp
 CMakeFiles/nori.dir/src/0_toon.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/nori.dir/src/0_toon.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/0_toon.cpp.o -MF CMakeFiles/nori.dir/src/0_toon.cpp.o.d -o CMakeFiles/nori.dir/src/0_toon.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_toon.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/nori.dir/src/0_toon.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/0_toon.cpp.o -MF CMakeFiles/nori.dir/src/0_toon.cpp.o.d -o CMakeFiles/nori.dir/src/0_toon.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_toon.cpp
 
 CMakeFiles/nori.dir/src/0_toon.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/0_toon.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_toon.cpp > CMakeFiles/nori.dir/src/0_toon.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_toon.cpp > CMakeFiles/nori.dir/src/0_toon.cpp.i
 
 CMakeFiles/nori.dir/src/0_toon.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/0_toon.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_toon.cpp -o CMakeFiles/nori.dir/src/0_toon.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_toon.cpp -o CMakeFiles/nori.dir/src/0_toon.cpp.s
 
 CMakeFiles/nori.dir/src/0_aov.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/0_aov.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_aov.cpp
+CMakeFiles/nori.dir/src/0_aov.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_aov.cpp
 CMakeFiles/nori.dir/src/0_aov.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/nori.dir/src/0_aov.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/0_aov.cpp.o -MF CMakeFiles/nori.dir/src/0_aov.cpp.o.d -o CMakeFiles/nori.dir/src/0_aov.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_aov.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/nori.dir/src/0_aov.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/0_aov.cpp.o -MF CMakeFiles/nori.dir/src/0_aov.cpp.o.d -o CMakeFiles/nori.dir/src/0_aov.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_aov.cpp
 
 CMakeFiles/nori.dir/src/0_aov.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/0_aov.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_aov.cpp > CMakeFiles/nori.dir/src/0_aov.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_aov.cpp > CMakeFiles/nori.dir/src/0_aov.cpp.i
 
 CMakeFiles/nori.dir/src/0_aov.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/0_aov.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/0_aov.cpp -o CMakeFiles/nori.dir/src/0_aov.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/0_aov.cpp -o CMakeFiles/nori.dir/src/0_aov.cpp.s
 
 CMakeFiles/nori.dir/src/normals.cpp.o: CMakeFiles/nori.dir/flags.make
-CMakeFiles/nori.dir/src/normals.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/normals.cpp
+CMakeFiles/nori.dir/src/normals.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/normals.cpp
 CMakeFiles/nori.dir/src/normals.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/nori.dir/src/normals.cpp.o"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/normals.cpp.o -MF CMakeFiles/nori.dir/src/normals.cpp.o.d -o CMakeFiles/nori.dir/src/normals.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/normals.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/nori.dir/src/normals.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/normals.cpp.o -MF CMakeFiles/nori.dir/src/normals.cpp.o.d -o CMakeFiles/nori.dir/src/normals.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/normals.cpp
 
 CMakeFiles/nori.dir/src/normals.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/normals.cpp.i"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/normals.cpp > CMakeFiles/nori.dir/src/normals.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/normals.cpp > CMakeFiles/nori.dir/src/normals.cpp.i
 
 CMakeFiles/nori.dir/src/normals.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/normals.cpp.s"
-	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/src/normals.cpp -o CMakeFiles/nori.dir/src/normals.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/normals.cpp -o CMakeFiles/nori.dir/src/normals.cpp.s
+
+CMakeFiles/nori.dir/src/measured.cpp.o: CMakeFiles/nori.dir/flags.make
+CMakeFiles/nori.dir/src/measured.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/measured.cpp
+CMakeFiles/nori.dir/src/measured.cpp.o: CMakeFiles/nori.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/nori.dir/src/measured.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/nori.dir/src/measured.cpp.o -MF CMakeFiles/nori.dir/src/measured.cpp.o.d -o CMakeFiles/nori.dir/src/measured.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/measured.cpp
+
+CMakeFiles/nori.dir/src/measured.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/nori.dir/src/measured.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/measured.cpp > CMakeFiles/nori.dir/src/measured.cpp.i
+
+CMakeFiles/nori.dir/src/measured.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/nori.dir/src/measured.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/src/measured.cpp -o CMakeFiles/nori.dir/src/measured.cpp.s
 
 # Object files for target nori
 nori_OBJECTS = \
@@ -640,7 +654,8 @@ nori_OBJECTS = \
 "CMakeFiles/nori.dir/src/0_ndotl.cpp.o" \
 "CMakeFiles/nori.dir/src/0_toon.cpp.o" \
 "CMakeFiles/nori.dir/src/0_aov.cpp.o" \
-"CMakeFiles/nori.dir/src/normals.cpp.o"
+"CMakeFiles/nori.dir/src/normals.cpp.o" \
+"CMakeFiles/nori.dir/src/measured.cpp.o"
 
 # External object files for target nori
 nori_EXTERNAL_OBJECTS =
@@ -683,6 +698,7 @@ nori: CMakeFiles/nori.dir/src/0_ndotl.cpp.o
 nori: CMakeFiles/nori.dir/src/0_toon.cpp.o
 nori: CMakeFiles/nori.dir/src/0_aov.cpp.o
 nori: CMakeFiles/nori.dir/src/normals.cpp.o
+nori: CMakeFiles/nori.dir/src/measured.cpp.o
 nori: CMakeFiles/nori.dir/build.make
 nori: ext_build/tbb/libtbb_static.a
 nori: ext_build/libpugixml.a
@@ -694,7 +710,7 @@ nori: ext_build/openexr/IlmBase/IlmThread/libIlmThread.a
 nori: ext_build/openexr/IlmBase/Iex/libIex.a
 nori: /usr/lib/x86_64-linux-gnu/libz.so
 nori: CMakeFiles/nori.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Linking CXX executable nori"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Linking CXX executable nori"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/nori.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -706,6 +722,6 @@ CMakeFiles/nori.dir/clean:
 .PHONY : CMakeFiles/nori.dir/clean
 
 CMakeFiles/nori.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles/nori.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles/nori.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/nori.dir/depend
 

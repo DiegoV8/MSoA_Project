@@ -1,4 +1,4 @@
-# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase
+# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -43,16 +43,16 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/OpenEXR" TYPE FILE FILES "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/config/IlmBaseConfig.h")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/OpenEXR" TYPE FILE FILES "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/config/IlmBaseConfig.h")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half/cmake_install.cmake")
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Iex/cmake_install.cmake")
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/IexMath/cmake_install.cmake")
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Imath/cmake_install.cmake")
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/IlmThread/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Iex/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/IexMath/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Imath/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/IlmThread/cmake_install.cmake")
 
 endif()
 

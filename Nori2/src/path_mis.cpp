@@ -57,7 +57,7 @@ class PathTracingMIS: public Integrator {
         BSDFQueryRecord bRec(viewerLocal);
         bRec.uv = its.uv;
         Color3f bsdfWeight = bsdf->sample(bRec, sampler->next2D());
-        if (bsdfWeight.isZero()) return Color3f(0.f);
+        // if (bsdfWeight.isZero()) return Color3f(0.f);
 
         bool discrete = (bRec.measure == EDiscrete);
 

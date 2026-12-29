@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Include any dependencies generated for this target.
 include ext_build/CMakeFiles/pugixml.dir/depend.make
@@ -70,18 +70,18 @@ include ext_build/CMakeFiles/pugixml.dir/progress.make
 include ext_build/CMakeFiles/pugixml.dir/flags.make
 
 ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o: ext_build/CMakeFiles/pugixml.dir/flags.make
-ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/pugixml/src/pugixml.cpp
+ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/pugixml/src/pugixml.cpp
 ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o: ext_build/CMakeFiles/pugixml.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o -MF CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o.d -o CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/pugixml/src/pugixml.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o -MF CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o.d -o CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o -c /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/pugixml/src/pugixml.cpp
 
 ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.i"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/pugixml/src/pugixml.cpp > CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.i
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/pugixml/src/pugixml.cpp > CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.i
 
 ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.s"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build && /usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/pugixml/src/pugixml.cpp -o CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.s
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/pugixml/src/pugixml.cpp -o CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.s
 
 # Object files for target pugixml
 pugixml_OBJECTS = \
@@ -93,19 +93,19 @@ pugixml_EXTERNAL_OBJECTS =
 ext_build/libpugixml.a: ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o
 ext_build/libpugixml.a: ext_build/CMakeFiles/pugixml.dir/build.make
 ext_build/libpugixml.a: ext_build/CMakeFiles/pugixml.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libpugixml.a"
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build && $(CMAKE_COMMAND) -P CMakeFiles/pugixml.dir/cmake_clean_target.cmake
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/pugixml.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libpugixml.a"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build && $(CMAKE_COMMAND) -P CMakeFiles/pugixml.dir/cmake_clean_target.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/pugixml.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 ext_build/CMakeFiles/pugixml.dir/build: ext_build/libpugixml.a
 .PHONY : ext_build/CMakeFiles/pugixml.dir/build
 
 ext_build/CMakeFiles/pugixml.dir/clean:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build && $(CMAKE_COMMAND) -P CMakeFiles/pugixml.dir/cmake_clean.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build && $(CMAKE_COMMAND) -P CMakeFiles/pugixml.dir/cmake_clean.cmake
 .PHONY : ext_build/CMakeFiles/pugixml.dir/clean
 
 ext_build/CMakeFiles/pugixml.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/CMakeFiles/pugixml.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/CMakeFiles/pugixml.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : ext_build/CMakeFiles/pugixml.dir/depend
 

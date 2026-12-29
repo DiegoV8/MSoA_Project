@@ -1,7 +1,7 @@
 ext_build/nanogui/CMakeFiles/nanogui-obj.dir/nanogui_resources.cpp.o: \
- /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/nanogui/nanogui_resources.cpp \
+ /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/nanogui/nanogui_resources.cpp \
  /usr/include/stdc-predef.h \
- /usr/lib/gcc/x86_64-linux-gnu/12/include/stdint.h /usr/include/stdint.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \

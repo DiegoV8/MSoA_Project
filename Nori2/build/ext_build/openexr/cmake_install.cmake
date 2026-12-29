@@ -1,4 +1,4 @@
-# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr
+# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,8 +44,8 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/cmake_install.cmake")
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/cmake_install.cmake")
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/cmake_install.cmake")
 
 endif()
 

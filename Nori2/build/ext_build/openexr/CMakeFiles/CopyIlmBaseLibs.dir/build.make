@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2
+CMAKE_SOURCE_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build
+CMAKE_BINARY_DIR = /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build
 
 # Utility rule file for CopyIlmBaseLibs.
 
@@ -67,10 +67,10 @@ include ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/compiler_depend.make
 include ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/progress.make
 
 ext_build/openexr/CMakeFiles/CopyIlmBaseLibs:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half/ /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/IlmThread/ /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Iex/ /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Imath/ /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half/ /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/IlmThread/ /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Iex/ /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr && /usr/bin/cmake -E copy_directory /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Imath/ /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/OpenEXR/IlmImf/
 
 CopyIlmBaseLibs: ext_build/openexr/CMakeFiles/CopyIlmBaseLibs
 CopyIlmBaseLibs: ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/build.make
@@ -81,10 +81,10 @@ ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/build: CopyIlmBaseLibs
 .PHONY : ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/build
 
 ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/clean:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr && $(CMAKE_COMMAND) -P CMakeFiles/CopyIlmBaseLibs.dir/cmake_clean.cmake
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr && $(CMAKE_COMMAND) -P CMakeFiles/CopyIlmBaseLibs.dir/cmake_clean.cmake
 .PHONY : ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/clean
 
 ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/depend:
-	cd /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2 /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : ext_build/openexr/CMakeFiles/CopyIlmBaseLibs.dir/depend
 

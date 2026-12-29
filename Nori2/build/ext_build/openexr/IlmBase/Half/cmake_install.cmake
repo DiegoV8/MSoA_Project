@@ -1,4 +1,4 @@
-# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half
+# Install script for directory: /home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -43,19 +43,19 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half/libHalf.a")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half/libHalf.a")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/build/ext_build/openexr/IlmBase/Half/CMakeFiles/Half.dir/install-cxx-module-bmi-Release.cmake" OPTIONAL)
+  include("/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/build/ext_build/openexr/IlmBase/Half/CMakeFiles/Half.dir/install-cxx-module-bmi-Release.cmake" OPTIONAL)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/OpenEXR" TYPE FILE FILES
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/half.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/halfFunction.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/halfExport.h"
-    "/home/porxater/Documents/Universidad/1M/Graphics/Nori2-2026/Nori2/ext/openexr/IlmBase/Half/halfLimits.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/half.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/halfFunction.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/halfExport.h"
+    "/home/porxater/Documents/Universidad/1M/Graphics/MSoA_Project/Nori2/ext/openexr/IlmBase/Half/halfLimits.h"
     )
 endif()
 
