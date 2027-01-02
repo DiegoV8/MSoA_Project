@@ -376,6 +376,9 @@ public:
         //     << memString(m_F.size() * sizeof(uint32_t) +
         //                  sizeof(float) * (m_V.size() + m_N.size() + m_UV.size()))
         //     << ")" << endl;
+
+        // Load Bump Map
+        loadBumpMap(propList);
     }
 
 protected:

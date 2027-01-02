@@ -26,6 +26,8 @@
 #include <nori/emitter.h>
 #include <nori/warp.h>
 #include <Eigen/Geometry>
+#include <filesystem/resolver.h>
+#include <fstream>
 
 NORI_NAMESPACE_BEGIN
 
@@ -169,6 +171,110 @@ float Mesh::pdf(const Point3f &p) const
     return m_pdf.getNormalization();   // = 1 / total surface area
 }
 
+/*
+ * Final Project Bump Mapping functions.
+ */
+
+void Mesh::loadBumpMap(const PropertyList &props) {
+    std::string name = props.getString("bump", "");
+    if (name.empty())
+        return;
+
+    m_bumpScale = props.getFloat("bumpScale", 0.005f);
+    m_bumpRepeat = props.getFloat("bumpRepeat", 1.0f);
+
+    /* Binary 8-bit PGM (P5): a short text header and one byte per texel.
+       Values are read as they are, with no gamma decoding.
+       Header comments (lines starting with #) are skipped */
+    filesystem::path path = getFileResolver()->resolve(name);
+    std::ifstream is(path.str(), std::ios::binary);
+    auto token = [&is]() {
+        std::string s, rest;
+        while (is >> s && s[0] == '#')
+            std::getline(is, rest);
+        return s;
+    };
+
+    if (token() != "P5")
+        throw NoriException("Mesh: \"%s\" is missing or not a binary PGM", name);
+    m_bumpW = std::atoi(token().c_str());
+    m_bumpH = std::atoi(token().c_str());
+    int maxVal = std::atoi(token().c_str());
+    if (m_bumpW <= 0 || m_bumpH <= 0 || maxVal <= 0 || maxVal > 255)
+        throw NoriException("Mesh: unsupported PGM header in \"%s\"", name);
+    is.get(); // single whitespace before the pixel data
+
+    std::vector<unsigned char> raw((size_t) m_bumpW * m_bumpH);
+    is.read(reinterpret_cast<char *>(raw.data()), raw.size());
+    if (!is)
+        throw NoriException("Mesh: \"%s\" is truncated", name);
+
+    m_bump.resize(raw.size());
+    for (size_t i = 0; i < raw.size(); ++i)
+        m_bump[i] = raw[i] / (float) maxVal;
+}
+
+float Mesh::bumpHeight(const Point2f &uv) const {
+    /* Texel coordinates, with texel centers at +0.5 */
+    float x = uv.x() * m_bumpRepeat * m_bumpW - 0.5f;
+    float y = uv.y() * m_bumpRepeat * m_bumpH - 0.5f;
+    int x0 = (int) std::floor(x), y0 = (int) std::floor(y);
+    float fx = x - x0, fy = y - y0;
+
+    /* Wrap around so that the map tiles */
+    auto texel = [this](int i, int j) {
+        i = (i % m_bumpW + m_bumpW) % m_bumpW;
+        j = (j % m_bumpH + m_bumpH) % m_bumpH;
+        return m_bump[(size_t) j * m_bumpW + i];
+    };
+
+    return (1 - fy) * ((1 - fx) * texel(x0, y0)     + fx * texel(x0 + 1, y0)) +
+           fy       * ((1 - fx) * texel(x0, y0 + 1) + fx * texel(x0 + 1, y0 + 1));
+}
+
+void Mesh::applyBump(n_UINT index, Intersection &its) const {
+    if (m_bump.empty() || m_UV.cols() == 0)
+        return;
+
+    n_UINT i0 = m_F(0, index), i1 = m_F(1, index), i2 = m_F(2, index);
+    Point3f p0 = m_V.col(i0), p1 = m_V.col(i1), p2 = m_V.col(i2);
+    Point2f uv0 = m_UV.col(i0), uv1 = m_UV.col(i1), uv2 = m_UV.col(i2);
+
+    /* Solve for dp/du and dp/dv from the two triangle edges */
+    Vector3f dp1 = p1 - p0, dp2 = p2 - p0;
+    Point2f duv1 = uv1 - uv0, duv2 = uv2 - uv0;
+    float det = duv1.x() * duv2.y() - duv1.y() * duv2.x();
+    if (std::abs(det) < 1e-12f)
+        return; // degenerate UVs: leave the surface smooth
+
+    Vector3f dpdu = (dp1 * duv2.y() - dp2 * duv1.y()) / det;
+    Vector3f dpdv = (dp2 * duv1.x() - dp1 * duv2.x()) / det;
+
+    /* Project onto the tangent plane of the (interpolated) shading normal */
+    Vector3f n = its.shFrame.n;
+    dpdu -= n * n.dot(dpdu);
+    dpdv -= n * n.dot(dpdv);
+
+    /* Slope of the height map by finite differences, one texel apart */
+    float du = 1.0f / (m_bumpW * m_bumpRepeat);
+    float dv = 1.0f / (m_bumpH * m_bumpRepeat);
+    float h = bumpHeight(its.uv);
+    float dhdu = (bumpHeight(Point2f(its.uv.x() + du, its.uv.y())) - h) / du;
+    float dhdv = (bumpHeight(Point2f(its.uv.x(), its.uv.y() + dv)) - h) / dv;
+
+    /* Tangents of the displaced surface and its normal */
+    Vector3f su = dpdu + n * (m_bumpScale * dhdu);
+    Vector3f sv = dpdv + n * (m_bumpScale * dhdv);
+    Vector3f nb = su.cross(sv).normalized();
+    if (nb.dot(n) < 0) // mirrored UVs flip the cross product
+        nb = -nb;
+
+    its.shFrame = Frame(its.p, nb);
+}
+
+/*
+ * End of Final Project Bump Mapping functions.
+ */
 
 void Mesh::addChild(NoriObject *obj, const std::string& name) {
     switch (obj->getClassType()) {

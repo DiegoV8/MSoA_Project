@@ -177,9 +177,22 @@ public:
      * */
     EClassType getClassType() const { return EMesh; }
 
+    /**
+     * \brief Perturb the shading frame of a hit on triangle \c index
+     * using the bump map. Does nothing if the mesh has no bump map.
+     * Call it after its.p, its.uv and its.shFrame have been filled in.
+     */
+    void applyBump(n_UINT index, Intersection &its) const;
+
 protected:
     /// Create an empty mesh
     Mesh();
+
+    /// Read the optional "bump", "bumpScale" and "bumpRepeat" properties
+    void loadBumpMap(const PropertyList &props);
+
+    /// Bilinearly interpolated height in [0, 1], tiled over UV space
+    float bumpHeight(const Point2f &uv) const;
 
 protected:
     std::string m_name;                  ///< Identifying name
@@ -191,6 +204,11 @@ protected:
     Emitter      *m_emitter = nullptr;   ///< Associated emitter, if any
     BoundingBox3f m_bbox;                ///< Bounding box of the mesh
     DiscretePDF  m_pdf;                  ///< Discrete pdf for sampling triangles uniformly wrt their area. 
+
+    std::vector<float> m_bump;           ///< Height map texels (empty = no bump)
+    int m_bumpW = 0, m_bumpH = 0;        ///< Height map resolution
+    float m_bumpScale = 0.0f;            ///< Bump height in scene units
+    float m_bumpRepeat = 1.0f;           ///< Number of tiles per UV unit
 };
 
 NORI_NAMESPACE_END

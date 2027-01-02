@@ -689,6 +689,9 @@ bool Accel::rayIntersect(const Ray3f &_ray, Intersection &its, bool shadowRay) c
 		else {
 			its.shFrame = its.geoFrame;
 		}
+
+		// Bump mapping: perturbs shFrame
+		mesh->applyBump(f, its);
 	}
 
 	return foundIntersection;
